@@ -18,7 +18,3 @@ tags:
 关闭空间地址 [http://imgcache.qq.com/qzone/web/load3.htm](http://imgcache.qq.com/qzone/web/load3.htm)
 
 当初还是黄钻，里面的东西可以随便用，像小孩过家家一样，把里面的东西堆堆摆摆的，没什么意思。完全是花钱炫耀的东西。现在想想，还是关了的好。省心！
-
----
-
-

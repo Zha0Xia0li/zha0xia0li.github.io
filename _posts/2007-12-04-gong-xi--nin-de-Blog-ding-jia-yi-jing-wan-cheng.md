@@ -20,7 +20,3 @@ Feedsky.com
 Feedsky广告团队祝您使用愉快
 
 Feedsky.com ©2007 All Rights Reserved
-
----
-
-

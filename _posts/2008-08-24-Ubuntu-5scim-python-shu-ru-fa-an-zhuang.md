@@ -9,7 +9,7 @@ tags:
 - Python
 - Linux
 ---
-[![](/assets/images/2008/08/e697a0e6a087e9a2981.jpg)](/uploads/2008/08/e697a0e6a087e9a2981.jpg)
+[![](/assets/images/2008/08/e697a0e6a087e9a2981.jpg)](/assets/images/2008/08/e697a0e6a087e9a2981.jpg)
 scim-python基于scim， 安装后即与scim整合， 整合了搜狗拼音输入法的词库，而且能动态调整词频，用辅助键选词，简单的英文提示。scim-python带了两个输入法：巨蟒拼音输入法和整句输入法。缺点是：因为python的缘故，某些情况下反应比较慢，一般情况下反应速度还是可以。
 安装步骤：
 http://code.google.com/p/scim-python/downloads/list下载 scim-python源代码包。
@@ -51,7 +51,3 @@ make[1]: Leaving directory `/home/leslie/scim-python-0.1.8/src'
 make:  [install-recursive] 错误 1
 
 安装：sudo apt-get install build-essential gcc make autoconf automake libtool gdb g++
-
----
-
-

@@ -24,7 +24,3 @@ The app includes the following features:
 You can see WordPress on the iPhone in action in the video below or check out screenshots [here](http://iphone.wordpress.org/gallery/):
 更多信息可以查看 [iphone.wordpress.org](http://iphone.wordpress.org/)
 从iTunes下载该应用程序，请点击[这里](http://phobos.apple.com/WebObjects/MZStore.woa/wa/viewSoftware?id=285073074&mt=8)。
-
----
-
-

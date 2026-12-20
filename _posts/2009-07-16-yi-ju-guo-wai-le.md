@@ -17,7 +17,3 @@ tags:
 搬到了[酋长](http://www.qiuzhang.org/)的[WopusIDC](http://idc.wopus.org/announce/260.html)，900.88块400M，很便宜速度也很快。感谢[酋长](http://www.qiuzhang.org/)全程帮忙搬家。我没有做任何操作，他直接就给我弄好了。真是个好人。
 Twitter被墙，我自己也弄了个山寨的，[http://t.blog.zhaoxiao.li](http://t.blog.zhaoxiao.li)。没事的时候上来唠叨下。
 终于删除了博客下面必填的备案编号，OMG。
-
----
-
-

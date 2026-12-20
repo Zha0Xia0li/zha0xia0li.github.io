@@ -20,7 +20,3 @@ Royale Noir-黑色版Royale桌面主题
 ![](/assets/images/2007/12/26.jpg)
 
 图中壁纸下载：[点我下载](http://blog.zhaoxiao.li/mydown/bizhi.rar)
-
----
-
-

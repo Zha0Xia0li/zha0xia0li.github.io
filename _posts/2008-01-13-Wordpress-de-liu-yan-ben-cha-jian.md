@@ -25,7 +25,3 @@ tags:
 5.点save保存。一个留言本就建好了。
 
 在basic setting处还有一些别的选项，在advanved setting处还可以自定义模板。功能真的好强大。演示：[Gustbook](http://blog.zhaoxiao.li/gustsbook) 欢迎给我留言哦！
-
----
-
-

@@ -31,7 +31,3 @@ longer be found in that source. That means the author of mimemagic
 (0.3.5) has removed it. You'll need to update your bundle to a version
 other than mimemagic (0.3.5) that hasn't been removed in order to
 install.
-
----
-
-

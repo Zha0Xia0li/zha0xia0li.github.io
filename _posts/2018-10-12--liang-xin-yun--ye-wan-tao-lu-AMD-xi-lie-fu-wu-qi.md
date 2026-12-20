@@ -11,7 +11,3 @@ tags:
 腾讯也学坏了，首推了AMD系列服务器，1核1G1M50G，3年最低只要631.8.
 [![](/assets/images/2018/10/tengxunyun-450x234.png)](/uploads/2018/10/tengxunyun.png)
 购买地址：[AMD系列服务器](https://cloud.tencent.com/redirect.php?redirect=10086&cps_key=de0b5d2df2bcfebb2e96f1ebed38f597)
-
----
-
-

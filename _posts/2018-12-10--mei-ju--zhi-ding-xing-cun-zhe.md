@@ -4,7 +4,8 @@ date: '2018-12-10 00:00:00'
 slug: -mei-ju--zhi-ding-xing-cun-zhe
 categories:
 - 杂项
-tags: []
+tags:
+- 美剧
 ---
 好久没看过这么爽，这么刺激的美剧了，一天狂追14集，还是我心中的小强主演的，以前叫Jack，这次变成了tom，感觉怪怪的。
 
@@ -13,7 +14,3 @@ tags: []
 ![](/assets/images/2018/12/11-450x299.jpg)
 
 ![](/assets/images/2018/12/22-450x299.jpg)
-
----
-
-

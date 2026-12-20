@@ -26,7 +26,3 @@ Once the computer has rebooted, you can test to see if the swapfile is being uti
 （重起系统后，可以通过cat /proc/meminfo|grep Swap命令察看扩展分区是否被挂载利用。）
 The steps above can also be used to add more swap space to a system that has an existing swap partition.
 （这些步骤同样可以用来增加现有扩展分区的大小。）
-
----
-
-

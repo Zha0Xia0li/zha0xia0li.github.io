@@ -8,9 +8,5 @@ tags:
 - jekyll
 - 软件
 ---
-[![](/assets/images/2008/05/wordpress.jpg)](/uploads/2008/05/wordpress.jpg)
+[![](/assets/images/2008/05/wordpress.jpg)](/assets/images/2008/05/wordpress.jpg)
 Happy Birthday ! Five years old already !
-
----
-
-

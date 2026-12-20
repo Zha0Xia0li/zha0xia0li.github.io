@@ -39,7 +39,3 @@ tags:
 ![](/assets/images/2022/12/FjW0JKaUoAAGDV2-300x267.jpg)
 
 ![](/assets/images/2022/12/FjW0JKZVsAA-9sl-300x267.jpg)
-
----
-
-

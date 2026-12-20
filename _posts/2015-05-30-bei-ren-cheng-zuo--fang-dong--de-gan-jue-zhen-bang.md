@@ -4,7 +4,8 @@ date: '2015-05-30 00:00:00'
 slug: bei-ren-cheng-zuo--fang-dong--de-gan-jue-zhen-bang
 categories:
 - 生活
-tags: []
+tags:
+- 房子
 ---
 本来是应该在2015/5/30那天记录下的，人老了，就是懒。
 交房了，已租掉。交房那天被中介狂轰滥炸，那天有差不多100个电话。
@@ -21,7 +22,3 @@ tags: []
 ![IMG_0153](/assets/images/2015/06/IMG_0153.jpg)
 再次在屋子里放鞭炮，真的好响啊！
 ![IMG_0154](/assets/images/2015/06/IMG_0154.jpg)
-
----
-
-

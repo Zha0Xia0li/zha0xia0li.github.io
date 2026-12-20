@@ -90,7 +90,3 @@ Community Server可以说，在企业级的应用这块，它的优势太明显�
 2）asp.net MVC+flex：我们的网站（www.5aTest.com），尚在内测中，等不急的朋友去blog上骂几句吧：http://blog.5atest.com
 
 3) php: 一位朋友的，也在内测中的网站：赛客http://www.psytopic.com/mag/
-
----
-
-

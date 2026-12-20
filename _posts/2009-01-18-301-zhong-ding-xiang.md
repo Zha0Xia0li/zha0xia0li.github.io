@@ -25,7 +25,3 @@ rewriterule ^(.)$ http://www.your-new-domain.com/$1 [L,R=301]
 
 # END WordPress
 注意：进行重定向工作后，新域名博客内容的永久链接要与旧域名的永久链接格式保持一致。
-
----
-
-

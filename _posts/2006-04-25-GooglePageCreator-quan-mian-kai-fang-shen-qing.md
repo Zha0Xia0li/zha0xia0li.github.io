@@ -28,7 +28,3 @@ Google Page 开放申请，只要有GMail就可以拥有Google Page了!
 4）并且出乎意料的简单，当你点击Change Look（改变外观）的时候，会发现Google早就准备了几十套现成的模板样式供你选择。你只需点击自己喜欢的便可生效，省却了非常多的功夫。类似地，当你点击Change Layout（改变布局），也会出现各种布局形式让你选择。
 6）作好后点publish就发布了。是不是很简单啊。
 空间演示：[http://zhxiaoli.googlepages.com/](http://zhxiaoli.googlepages.com/)
-
----
-
-

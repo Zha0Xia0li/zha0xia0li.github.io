@@ -19,7 +19,3 @@ Local View： [Test Run](http://wpthemes.blogohblog.net/index.php?wptheme=Limau+
 3、删掉了原来的广告，修改为阿里妈妈们广告，广告代码更容易修改。
 4、一些细节地方修改。。。
 （压缩包内包含logo PSD 源文件）
-
----
-
-

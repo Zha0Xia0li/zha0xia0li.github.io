@@ -16,7 +16,3 @@ tags:
 ![](/assets/images/2009/04/e697a0e6a087e9a2982.jpg)
 现在的博客主题：Firefox,WordPress,Ubntu,Linux,开源，网络，资讯，和一些生活点滴。
 时已逝去，博将继续。
-
----
-
-

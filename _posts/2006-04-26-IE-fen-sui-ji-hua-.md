@@ -17,7 +17,3 @@ explorerdestroyer 发布了一段 Javascript 代码, 代码名叫 " Explorer Des
 如何使用呢? 看看[这里](http://www.explorerdestroyer.com/install.php)就知道了.
 访问: [http://www.explorerdestroyer.com/](http://www.explorerdestroyer.com/)
 下载: ["Explorerdestoyer"代码](http://www.explorerdestroyer.com/Explorer_Destroyer.zip)
-
----
-
-

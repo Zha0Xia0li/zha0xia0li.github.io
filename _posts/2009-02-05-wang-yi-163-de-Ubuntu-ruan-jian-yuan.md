@@ -20,7 +20,3 @@ deb-src http://mirrors.163.com/ubuntu/  intrepid-proposed main restricted univer
 deb-src  http://mirrors.163.com/ubuntu/ intrepid-backports main restricted universe  multiverse
 
 具体请看这里：[http://www.ownlinux.cn/2009/02/05/ubuntu-wangyi-163-sourceslist/](http://www.ownlinux.cn/2009/02/05/ubuntu-wangyi-163-sourceslist/)
-
----
-
-

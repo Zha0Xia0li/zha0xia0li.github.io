@@ -10,7 +10,3 @@ tags:
 我生日，呵呵！
 
 Happy birthday to me !
-
----
-
-

@@ -17,7 +17,3 @@ tags:
 在我国东北现在有好多朝鲜人和汉族人在一起生活工作。叫他们高丽可以，叫高丽棒子他会跟你急。
 
 来源于百度知道：[http://zhidao.baidu.com/question/51613006.html](http://zhidao.baidu.com/question/51613006.html)
-
----
-
-

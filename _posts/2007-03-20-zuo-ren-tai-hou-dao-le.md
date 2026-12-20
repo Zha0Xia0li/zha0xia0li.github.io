@@ -4,7 +4,8 @@ date: '2007-03-20 00:00:00'
 slug: zuo-ren-tai-hou-dao-le
 categories:
 - 网络
-tags: []
+tags:
+- Life
 ---
 这年头，做人要厚道，但不能太厚道了。所谓：人善被人欺，马善被人骑啊！
 
@@ -23,7 +24,3 @@ Somebody come , sombody leave.
 好有诗意哦，呵呵。我周一的Report就是这样开头的。[stopper]
 
 最近新煮了个米[www.havxi.cn](http://www.havxi.cn)一块钱一个，不煮白不煮。也不知道干什么，玩玩而已！
-
----
-
-

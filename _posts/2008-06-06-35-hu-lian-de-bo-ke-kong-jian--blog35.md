@@ -22,7 +22,3 @@ tags:
 ![](/assets/images/2008/06/5.jpg)
 每个blog50M免费空间
 ![](/assets/images/2008/06/6.jpg)
-
----
-
-

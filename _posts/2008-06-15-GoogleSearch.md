@@ -9,7 +9,3 @@ tags:
 ---
 Google new logo . So cool !
 ![](/assets/images/2008/06/new-google-logo-thumb.jpg)
-
----
-
-

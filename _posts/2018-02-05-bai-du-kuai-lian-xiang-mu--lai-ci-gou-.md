@@ -17,7 +17,3 @@ tags:
 第二只：https://pet-chain.baidu.com/chain/splash?appId=2&tpl=wallet
 第三只：https://pet-chain.baidu.com/chain/splash?appId=3&tpl=wallet
 第四只：https://pet-chain.baidu.com/chain/splash?appId=4&tpl=wallet
-
----
-
-

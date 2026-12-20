@@ -12,7 +12,3 @@ tags:
 ---
 ![](/assets/images/2008/06/iplogoh.gif)
 [MyIpNeighbors](http://www.myipneighbors.com/)输入你的IP地址或域名，就可以查看都有那些网站和你在同一个服务器上了，My God ！我的空间服务器上竟然分了302份。晕死！
-
----
-
-

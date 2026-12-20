@@ -27,7 +27,3 @@ tags:
 	- [WP-Contact Form](http://ryanduff.net/projects/wp-contactform/): this plugin lets you easily add a contact form to your WordPress site. Just create a contact page, paste the snippet of code that calls up the contact form code, and you're set: you get instant functionality that your site visitors will love!
 
 	- [WPVideo](http://www.skarcha.com/wp-plugins/wpvideo/): I've saved the best for last! This is, hands down, no contest, the easiest video plugin for WordPress! It should be packaged together with WordPress and shipped out as a standard config, that's how easy it is to use! After it's installed, you just tag any YouTube, Google Video or MetaCafe video link with a simple [video] snippet, and that's all you need do! The video automatically displays, and you can configure the display of additional data such as video title, duration, and even a download link. I've seen some video plugins for WordPress require you to paste special codes from the video URLs, or to use arcane tags and make ridiculous changes to core WordPress template files, but not WPVideo! No, this is the easiest video plugin for WordPress, I guarantee it!
-
----
-
-

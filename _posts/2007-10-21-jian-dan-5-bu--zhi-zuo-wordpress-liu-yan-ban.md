@@ -55,7 +55,3 @@ foreach (array_reverse($comments) as $comment)
 这也给了我们一个启示，就是通过自定义页面模板的方式，我们可以定义一个全新页面，可以保留侧栏(sidebar)，页脚(foot)，也可以不保留，然后在内容(content)部分加入自己的php代码。
 
 原文转自：[http://blog.yepn.net/archives/167](http://blog.yepn.net/archives/167)
-
----
-
-

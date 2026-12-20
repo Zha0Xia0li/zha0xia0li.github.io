@@ -16,7 +16,3 @@ tags:
 3、找到ubuntu分区，通常文件格式为ext3(非Fat,Fat32或NTFS分区格式，Filesystem为深蓝色小方框)，右键点击，在弹出的菜单中选择“Delete”，同样的方法也删调linux-swap分区。确保所有ubuntu分区都已被删除。然后点击中间的绿色对勾图标(Apply),在弹出的对话框中选Apply，删除完成后close关掉。
 4、右击与刚刚删掉的Linux分区相邻的Windows分区（通常文件格式为Fat,Fat32或NTFS的分区），选择“Resize/Move”， 在出现的对话框中， 拖动滚动条右边的黑色小三角图标到最大位置（直至Free Space Following中的数字变为0），点“Resize/Move”， 然后点击中间的绿色对勾图标(Apply),在弹出的对话框中选Apply。开始将删除掉的linux分区与Windows分区合并。完成后close关闭。
 5、将windows安装光盘放入光驱启动电脑，光盘内容加载完成后，选择到原来系统所在的硬盘分区，按回车键进入，然后按Esc取消，按两次F3键退出，重起后就能正常进入Windows了。
-
----
-
-

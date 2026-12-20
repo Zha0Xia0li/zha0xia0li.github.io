@@ -24,7 +24,3 @@ enable DVD movie playback
 sudo /usr/share/doc/libdvdread3/install-css.sh
 Note that you will need to install the Xine version of Totem Movie Player if you want fuss-free DVD movie playback.
 (安装Xine和Totem播放器来播放DVD。)
-
----
-
-

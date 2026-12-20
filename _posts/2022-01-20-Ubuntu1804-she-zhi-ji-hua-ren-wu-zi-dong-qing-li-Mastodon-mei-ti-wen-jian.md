@@ -37,7 +37,3 @@ PATH=/home/mastodon/.rbenv/shims:/home/mastodon/.rbenv/bin:/usr/local/bin:/usr/b
 0 5 3 cd /home/mastodon/live && RAILS_ENV=production /home/mastodon/live/bin/tootctl preview_cards remove --days=60
 
 然后保存即可，它会在每周三 2点 3点 4点 5点 运行一次。
-
----
-
-

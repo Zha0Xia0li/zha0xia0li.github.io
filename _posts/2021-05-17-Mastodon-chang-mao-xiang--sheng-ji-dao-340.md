@@ -12,7 +12,3 @@ su - mastodon
 bundle config deployment false
 cd /home/mastodon/live
 rm Gemfile.lock
-
----
-
-

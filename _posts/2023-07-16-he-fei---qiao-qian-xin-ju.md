@@ -38,7 +38,3 @@ tags:
 ![](/assets/images/2023/07/20230716_030222651_iOS-scaled.jpg)
 
 ![](/assets/images/2023/07/20230716_030229981_iOS-scaled.jpg)
-
----
-
-

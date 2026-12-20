@@ -9,7 +9,3 @@ tags:
 ---
 为庆祝[namecheap](https://www.namecheap.com)18岁生日，正在开展注册，续费18% off优惠。 Com域名只要8.88.
 [![](/assets/images/2018/10/namecheap-450x154.png)](/uploads/2018/10/namecheap.png)
-
----
-
-

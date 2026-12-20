@@ -15,7 +15,3 @@ tags:
 这个测试的地址是：[http://www.macdown.com/check/](http://www.macdown.com/check/)，也可以通过[http://www.macdown.com/check/check.php?site=athere.net](http://www.macdown.com/check/check.php?site=athere.net)把site=后的参数设置成为你的域名（不带主机名）。
 ![1444.jpg](/assets/images/2007/12/1444.jpg)
 原来我博客也这么不河蟹。怕怕！
-
----
-
-

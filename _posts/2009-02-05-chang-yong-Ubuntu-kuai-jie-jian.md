@@ -27,7 +27,3 @@ Alt+F10 最大化
 Alt+F5还原
 PrintScreen 抓图
 Alt+PrintScreen 抓图（活动窗口）
-
----
-
-

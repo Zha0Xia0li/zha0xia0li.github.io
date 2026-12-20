@@ -12,7 +12,3 @@ tags:
 [![](/assets/images/2009/04/e697a0e6a087e9a298.jpg)](http://blog.zhaoxiao.li/gallery/)
 
 大概在5.1的时候，会有男人人生最帅，女人人生最美的照片发布。
-
----
-
-

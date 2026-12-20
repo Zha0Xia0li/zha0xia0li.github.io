@@ -42,7 +42,3 @@ WordPress Widgets 让您可以只需要鼠标简单拖放操作便可重新安�
 您也可以在配置文件中强制写入您的网站和 WP 的网址，覆盖数据库中储存的设置。
 
 最后我们增加了 WP 代码中的函数文档，可以帮助您更快理解那些代码。 [点我下载。](http://www.havxi.cn/download/wordpress_2.2_zh_CN.zip)
-
----
-
-

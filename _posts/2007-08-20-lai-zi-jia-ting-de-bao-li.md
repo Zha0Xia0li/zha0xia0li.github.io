@@ -10,7 +10,3 @@ tags:
 ---
 ![](/assets/images/2007/12/6597588718_f2s.jpg) 
 Happened:Yesterday ,night.
-
----
-
-

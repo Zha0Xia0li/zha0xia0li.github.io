@@ -20,7 +20,3 @@ tags:
 ![](/assets/images/2009/11/erthygfds.jpg)
 功能：随时检测Gmail, Google Reader, Google Wave中未读的邮件，条目数目。Google Fan 必备哦！
 所有的一切扩展，都可以在[这里下载](http://www.chromeextensions.org/)。这里还有N多扩展，喜欢的自己淘吧！
-
----
-
-

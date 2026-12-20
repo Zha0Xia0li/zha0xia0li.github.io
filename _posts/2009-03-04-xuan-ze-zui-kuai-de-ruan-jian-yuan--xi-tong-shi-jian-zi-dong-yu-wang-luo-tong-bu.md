@@ -15,7 +15,3 @@ Click System ! Administration ! Software Sources. Click the Download From dropdo
 26、Ensure Ubuntu always knows the time（系统时间自动与网络同步）
 use Synaptic to install the ntp package. Once the package is installed, restart your computer. Configuration is automatic.
 (用新立得安装ntp，重起系统后，系统时间就会自动与网络保持一致。)
-
----
-
-

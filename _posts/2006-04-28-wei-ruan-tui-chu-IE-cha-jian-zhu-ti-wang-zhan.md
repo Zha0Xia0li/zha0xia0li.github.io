@@ -17,7 +17,3 @@ tags:
 E插件主题网站提供了免费和收费的IE6和IE7 BETA2插件并且分成安全(Security), 省时(Time savers), 浏览(Browsers)和娱乐(Entertainment) 四类同时还提供了搜索工具来帮助用户筛选插件. IE项目经理Tina Duff在其blog上说, 推出这个网站的目的是为了方便用户找到需要的插件, 并且也能对开发这些插件的合作伙伴起到促进的作用.　
 IE 7 beta 2的用户可以通过浏览器的工具菜单来访问这个站点, 具体操作是: 工具--->管理插件--->更多插件 .
 访问:[Add-Ons for Microsoft Internet Explorer ](http://www.ieaddons.com/)
-
----
-
-

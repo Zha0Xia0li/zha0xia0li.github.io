@@ -14,7 +14,3 @@ To return the file to view, just remove the period.
 （取消文件隐藏，将文件名前面的英文“.”取消。）
 If you want to make a file disappear from Nautilus’ view of files (including the desktop) but still appear in command-line listings, add a tilde symbol (~) to the end.
 （使文件在Nautilus中隐藏而在终端中显示，在文件名最后面加入“~”即可。）
-
----
-
-

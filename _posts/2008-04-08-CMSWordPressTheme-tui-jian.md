@@ -36,7 +36,3 @@ Options 以黑色调为主，是justintadlock继[Structure](http://justintadlock
 ![](/assets/images/2008/04/7.jpg)
 这款模板的很多元素来自于Revolution模板和Mimbo模板，是免费的。
 [下载](http://www.der-prinz.com/2008/01/20/download-branfordmagazine/) [演示](http://www.wp-themes.der-prinz.com/magazine/) 模板发布页面
-
----
-
-

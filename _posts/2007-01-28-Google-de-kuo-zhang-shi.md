@@ -60,7 +60,3 @@ Google的网络帝国正在以神奇的速度进行扩张,William Slawski整理�
 ·Outride - Outride是PARC(施乐帕洛阿尔托研究中心)旗下的公司,提供在线信息检索技术.2001年9月,Google将Outride的核心技术应用到它自己的搜索引擎中.Outride.com已经不存在,Outride.net象征性地指向了Google的首页.
 
 ·Deja - 原本是间基于新闻组Usenet服务的公司,于1995年创建.99年和2000年时,Deja盲目地陷进了在线购物这坛混水中.赔了不少银子,之后也就是2000年晚些时候,Deja将Shopping这部分业务卖给了eBay,成为Half.com的一部分.2001年2月,Google介入 Usenet服务并夺取了其新闻组存档,在私人收藏的帮助下,Google Groups使新闻组存档扩展到了1981年.时至今日,Deja的Usenet、邮件列表已经成为Google Groups的重要组成部分.
-
----
-
-

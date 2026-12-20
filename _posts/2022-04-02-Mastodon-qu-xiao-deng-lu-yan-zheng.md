@@ -12,7 +12,3 @@ tags:
 su - mastodon
 cd /home/mastodon/live
 RAILS_ENV=production bin/tootctl accounts modify X1a0l1 --skip-sign-in-token
-
----
-
-

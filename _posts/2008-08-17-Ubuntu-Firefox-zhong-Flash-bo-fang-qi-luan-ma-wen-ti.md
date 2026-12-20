@@ -16,7 +16,3 @@ tags:
 （2）删除49-sansserif.conf文件做完后重启firefox就可以了。
  sudo rm /etc/fonts/conf.d/49-sansserif.conf
 重新启动，在打开就好了，[Goolge音乐搜索](http://www.google.cn/music)中个歌曲名字就不是乱码了。
-
----
-
-

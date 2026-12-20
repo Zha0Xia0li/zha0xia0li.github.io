@@ -39,7 +39,3 @@ blogpost.asp
 并且把上传目录改在了PJBLOG默认的上传目录下，方便大家备份，选UBB和FCK编辑不变。
 
 PS:eWebEditor分流下载
-
----
-
-

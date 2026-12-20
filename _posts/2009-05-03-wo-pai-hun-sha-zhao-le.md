@@ -41,7 +41,3 @@ tags:
 ![](/assets/images/2009/05/DSCF3940-scaled.jpg)
 
 要看更多请看我的相册：[http://blog.zhaoxiao.li/gallery/](http://blog.zhaoxiao.li/gallery/)
-
----
-
-

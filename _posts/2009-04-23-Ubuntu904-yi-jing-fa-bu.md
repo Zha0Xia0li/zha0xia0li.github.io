@@ -23,7 +23,3 @@ tags:
 [http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-amd64.iso](http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-amd64.iso)
 [http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-alternate-i386.iso](http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-alternate-i386.iso)
 [http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-alternate-amd64.iso](http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-alternate-amd64.iso)
-
----
-
-

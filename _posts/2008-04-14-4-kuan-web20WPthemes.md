@@ -8,28 +8,24 @@ tags:
 - 网站
 ---
 1.Sodelicious 2
-[![](/assets/images/2008/04/t_sodelicious2.gif)](/uploads/2008/04/t_sodelicious2.gif)
+[![](/assets/images/2008/04/t_sodelicious2.gif)](/assets/images/2008/04/t_sodelicious2.gif)
 
 Preview Download
 
 2.Feel The Freedom
 
-[![](/assets/images/2008/04/t_ftf.gif)](/uploads/2008/04/t_ftf.gif)
+[![](/assets/images/2008/04/t_ftf.gif)](/assets/images/2008/04/t_ftf.gif)
 
 Preview Download
 
 3.Sodelicious
 
-[![](/assets/images/2008/04/t_sodelicious.gif)](/uploads/2008/04/t_sodelicious.gif)
+[![](/assets/images/2008/04/t_sodelicious.gif)](/assets/images/2008/04/t_sodelicious.gif)
 
 Preview  Download
 
 4.Sodelicious Black
 
-[![](/assets/images/2008/04/t_sodelicious_black.gif)](/uploads/2008/04/t_sodelicious_black.gif)
+[![](/assets/images/2008/04/t_sodelicious_black.gif)](/assets/images/2008/04/t_sodelicious_black.gif)
 
 Preview [Download](http://www.box.net/shared/oovfyndw0g)
-
----
-
-

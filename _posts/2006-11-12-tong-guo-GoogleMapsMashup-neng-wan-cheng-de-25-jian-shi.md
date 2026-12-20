@@ -62,7 +62,3 @@ tags:
 24. 货币兑换 [http://www.gchart.com/currency.php](http://www.gchart.com/currency.php)
 
 25. 换个地方生活 [http://www.housingmaps.com](http://www.housingmaps.com)
-
----
-
-

@@ -32,7 +32,3 @@ tags:
 ![](/assets/images/2007/12/121.jpg)
 
 谷歌拼音下载：[http://tools.google.com/pinyin/index.html](http://tools.google.com/pinyin/index.html)
-
----
-
-

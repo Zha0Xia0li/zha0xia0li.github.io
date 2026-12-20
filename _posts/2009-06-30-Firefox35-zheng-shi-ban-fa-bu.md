@@ -20,7 +20,3 @@ Mozilla 已开始为广大 Firefox 用户提供 3.5 正式版本的下载。Fire
 此外，Firefox 3.5 在程序执行性能及易用性方面也有所改善。
 
 Firefox 3.5 可从 Mozilla 的 [FTP](ftp://ftp.mozilla.org/pub/mozilla.org/firefox/releases/3.5/) 站点下载，提供包括[英文](ftp://ftp.mozilla.org/pub/mozilla.org/firefox/releases/3.5/linux-i686/en-US/firefox-3.5.tar.bz2)、[简体中文](ftp://ftp.mozilla.org/pub/mozilla.org/firefox/releases/3.5/linux-i686/zh-CN/firefox-3.5.tar.bz2)、[正体中文](ftp://ftp.mozilla.org/pub/mozilla.org/firefox/releases/3.5/linux-i686/zh-TW/firefox-3.5.tar.bz2) 等界面语言版本。
-
----
-
-

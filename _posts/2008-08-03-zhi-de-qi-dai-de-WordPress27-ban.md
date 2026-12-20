@@ -55,7 +55,3 @@ WordPess一个强项就是SEO，但很多朋友还是会手动的增强一下，
 如果各位也有关于Wordpress 2.7版本的消息，，欢迎留言分享！！
 8.2上午更新：感谢[wangyh](http://wangyh.net/)，每太注意原文地址。
 文章翻译自：[http://www.wopus.org/features-plan-wordpress-27.html#comment-1099](http://www.wopus.org/features-plan-wordpress-27.html#comment-1099)
-
----
-
-

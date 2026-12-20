@@ -4,7 +4,9 @@ date: '2020-02-07 00:00:00'
 slug: ke-bei-de-pi-min
 categories:
 - 杂项
-tags: []
+tags:
+- 网站
+- 疫情
 ---
 这是一个梦幻国度，有着海量可悲的屁民。
 街道上处处是核心价值观的宣传标语。
@@ -32,7 +34,3 @@ tags: []
 ![](/assets/images/2020/02/1581122908-d628a100d32a1052b656d8bdee222b6.jpg)
 
 ![](/assets/images/2020/02/1581122912-ed93ac2a0bce581ef4ea1a008c823b2.jpg)
-
----
-
-

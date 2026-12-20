@@ -13,7 +13,3 @@ tags:
 下载[Live Space Sync](http://privism.org/blog/live-sync)插件并安装。登录到博客后台，找到“文章－Live Sync”，在Space Name中输入你Live Space 网址的名称，例如，你的网址是： "http://3dian9.spaces.live.com" ,只需输入3dian9即可。在password中输入上面设置的机密文字。设置完成后，update options保存即可。
 同步WordPress博客内容到Live Space ,可以做个日志内容备份。我的网址是：
 [http://3dian9.spaces.live.com](http://3dian9.spaces.live.com)
-
----
-
-

@@ -4,7 +4,8 @@ date: '2006-12-27 00:00:00'
 slug: yue-yu-di-er-ji-di-13-ji-xia-zai
 categories:
 - 转载
-tags: []
+tags:
+- 美剧
 ---
 ![](/assets/images/2007/12/s20061227221022.jpg)中文名称：越狱第二季第13集
 
@@ -25,7 +26,3 @@ tags: []
 越狱第二季第13集迅雷下载地址：thunder://QUFodHRwOi8veXkudXViaXJkLmNvbS9mb3gxMy5ybXZiWlo=
 
 PS:现在又到了停播期。第十四级要到1月27号才开始。耐心等待吧……
-
----
-
-

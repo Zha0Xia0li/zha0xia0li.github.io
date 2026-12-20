@@ -23,7 +23,3 @@ Firefox 3.5 RC1终于发布了正式版。
 5、支持本地JSON和Web工作线程；
 6、改进Gecko排版引擎，包括更快的解析内容渲染；
 7、支持新的网络技术，诸如：HTML5中的和元素，可下载字体和其他新的CSS属性， JavaScript query selector，HTML5离线数据存储的应用，和SVG变换
-
----
-
-

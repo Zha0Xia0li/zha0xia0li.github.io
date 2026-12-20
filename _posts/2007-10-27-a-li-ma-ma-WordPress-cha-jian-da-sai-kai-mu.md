@@ -57,7 +57,3 @@ tags:
 	- 大赛落幕。
 
 点此访问 [阿里妈妈 WordPress 插件大赛](http://wordpress.org.cn/forums/thread-6560-1-1.html) 官方页面
-
----
-
-

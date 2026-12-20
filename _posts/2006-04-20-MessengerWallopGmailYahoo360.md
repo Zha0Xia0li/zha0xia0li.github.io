@@ -17,7 +17,3 @@ tags:
 4)![4.gif](/assets/images/2007/12/4.gif)
 请发信到[havxi@yahoo.com.cn](mailto:havxi@yahoo.com.cn)
 另外还有几个二代宠物．
-
----
-
-

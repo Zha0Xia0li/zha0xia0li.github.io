@@ -17,7 +17,3 @@ tags:
 5. 上传新版本。
 6. 访问[http://yoursite.com/wordpress/wp-admin/upgrade.php。](http://yoursite.com/wordpress/wp-admin/upgrade.php)
 7. 完毕。
-
----
-
-

@@ -20,7 +20,3 @@ tags:
 4. 如果是Linux服务器，请将jibberbook/xml/comments.xml的权限改为777.
 
 演示为：[http://blog.zhaoxiao.li/guestbook/](http://blog.zhaoxiao.li/guestbook/)欢迎留言！
-
----
-
-

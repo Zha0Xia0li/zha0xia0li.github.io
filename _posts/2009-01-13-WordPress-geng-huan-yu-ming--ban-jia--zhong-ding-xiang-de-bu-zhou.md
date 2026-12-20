@@ -26,7 +26,3 @@ RewriteRule ^(.) http://www.bbb.com/$1 [R]
 OK。这样访问AAA.com的时候就会马上重定向到BBB.com，更为重要的是访问AAA.com下面的每一个页面也都会重定向到BBB.com的相对页面，例如：访问http://www.AAA.com/news会重定向到http://www.BBB.com/news，这样不仅有利于SEO，而且不会看到404无法访问的页面。
 
 原文来自：[神农贝塔](http://www.sinobeta.com/wordpress-change-domain-moved-redirection.html)
-
----
-
-

@@ -4,7 +4,8 @@ date: '2009-02-23 00:00:00'
 slug: zai-zhong-duan-zhong-tiao-zheng-tu-pian-da-xiao
 categories:
 - 转载
-tags: []
+tags:
+- Linux
 ---
 11、Shrink or enlarge images at the command line（在终端中调整图片大小）
 you’ll need to install it via Synaptic (search for and install imagemagick)
@@ -18,7 +19,3 @@ The following will enlarge filename.bmp to twice its original size (although the
 
 convert -resize 200% filename.bmp filename_larger.bmp
 PS:图像需事先放到home 文件夹下
-
----
-
-

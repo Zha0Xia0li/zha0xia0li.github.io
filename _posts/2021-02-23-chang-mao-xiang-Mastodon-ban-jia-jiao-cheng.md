@@ -46,7 +46,3 @@ RAILS_ENV=production bundle exec rails assets:precompile
 RAILS_ENV=production ./bin/tootctl feeds build
 exit
 7. 从官网“配置 nginx”处继续安装
-
----
-
-

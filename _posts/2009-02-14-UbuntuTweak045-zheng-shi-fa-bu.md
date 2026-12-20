@@ -21,7 +21,3 @@ Ubuntu Tweak 0.4.5版加强了“软件包清理”，更新了一些PPA源，�
 源代码
 [ubuntu-tweak_0.4.5.orig.tar.gz](http://ubuntu-tweak.googlecode.com/files/ubuntu-tweak_0.4.5.orig.tar.gz)
 详细信息，请访问作者主页：[http://ubuntu-tweak.com](http://ubuntu-tweak.com)
-
----
-
-

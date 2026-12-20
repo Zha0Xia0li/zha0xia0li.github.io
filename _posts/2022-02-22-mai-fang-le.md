@@ -4,7 +4,8 @@ date: '2022-02-22 00:00:00'
 slug: mai-fang-le
 categories:
 - 生活
-tags: []
+tags:
+- 房子
 ---
 ![](/assets/images/2022/02/66ad092675140432fd702c473914814.jpg)
 2022年2月22日，农历正月二十二，星期二，也是大宝贝生日的日子。买了人生第三套房。未来美好，可期。
@@ -26,7 +27,3 @@ tags: []
 ![](/assets/images/2022/02/0b2105ff13d71a6cabecf71bfe01443-scaled-e1645576779474.jpg)
 户型图： 94.15的小三房：
 ![](/assets/images/2022/02/万科户型.jpg)
-
----
-
-

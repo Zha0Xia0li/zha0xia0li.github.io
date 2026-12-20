@@ -62,7 +62,3 @@ Sold only in Europe, Windows Vista Business N is identical to Windows Vista Busi
 A superset of all other Windows Vista versions, Windows Vista Ultimate has it all: It combines the leading-edge digital media features from Vista Home Premium with the business and mobility-oriented features available in Vista Business. This is the Vista version everyone will want. The only question is, can you afford it?
 
 截图页面: [http://www.winsupersite.com/showcase/winvista_rtm_ultimate_gallery.asp](http://www.winsupersite.com/showcase/winvista_rtm_ultimate_gallery.asp)
-
----
-
-

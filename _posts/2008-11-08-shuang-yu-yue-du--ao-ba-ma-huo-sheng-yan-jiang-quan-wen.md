@@ -111,7 +111,3 @@ This is our chance to answer that call. This is our moment. This is our time —
 
 Thank you, God bless you, and may God bless the United States of America.
 谢谢大家！愿上帝保佑你们，保佑美利坚合众国。
-
----
-
-

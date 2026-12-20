@@ -10,7 +10,3 @@ tags:
 ![](/assets/images/2014/05/3eeed969jw1egryhcptagj20ts15oalt.jpg)
 ![](/assets/images/2014/05/3eeed969jw1egsn2qi0nnj20mq0vkn4k.jpg)
 天气热了，妈妈给我剃了光头，人家可是女孩子呀！
-
----
-
-

@@ -15,7 +15,3 @@ open a terminal window and type cat /etc/lsb-release
 (在终端里输入：)
 
 cat /etc/lsb-release
-
----
-
-

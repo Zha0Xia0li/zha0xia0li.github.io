@@ -64,7 +64,3 @@ sudo gedit /etc/xdg/compiz/compiz-manager
 8、成功打开桌面效果和3D
 （以上在神舟F2370 X3100显卡上测试成功）
 原帖地址：[http://forum.ubuntu.org.cn/viewtopic.php?f=94&t=114571&start=15](http://forum.ubuntu.org.cn/viewtopic.php?f=94&t=114571&start=15)
-
----
-
-

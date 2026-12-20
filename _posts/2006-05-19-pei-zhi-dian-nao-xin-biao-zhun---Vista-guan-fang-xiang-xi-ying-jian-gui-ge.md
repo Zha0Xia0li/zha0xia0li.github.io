@@ -32,7 +32,3 @@ Windows Vista Premium Ready PC需求:
 7.音频输出
 
 8.Internet网络连接
-
----
-
-

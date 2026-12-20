@@ -20,7 +20,3 @@ cd /usr/share/fonts/apple/
 sudo mkfontscale
 sudo mkfontdir
 然后就可以设置系统字体了，看起来是不是很舒服，很有apple的感觉？
-
----
-
-

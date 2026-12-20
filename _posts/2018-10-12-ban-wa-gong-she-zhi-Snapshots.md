@@ -15,7 +15,3 @@ tags:
 ![](/assets/images/2018/10/Snapshots-450x288.png)
 如图，稍等几分钟就好了。创建过程VPS会重启。快照默认保存30天，可设置永久保存。还可下载，可还原，可导出。
 Import a Snapshots， 还可以导入其他Snapshots。
-
----
-
-

@@ -4,7 +4,8 @@ date: '2009-02-16 00:00:00'
 slug: cha-kan-huo-zhong-xin-shi-yong-zui-jin-shi-yong-de-ming-ling-li-shi
 categories:
 - 杂项
-tags: []
+tags:
+- Linux
 ---
 2、See (and reuse) the most recently typed commands（察看或重新使用最近使用的命令历史）
 history –这个命令是打开home下的 .bash_history，这里存放了最近使用的1000条命令
@@ -17,7 +18,3 @@ To actively rifle through your command history, hit Ctrl + r and then start typi
 (按Ctrl+R，开启终端自动输入功能（自动显示的内容为你曾经使用过的历史），当出现你要输入的内容是，按回车键确认。)
 To edit it before using it, hit Esc and then make your changes. Hitting the up and down cursor keys will also let you move through the most recently ommands typed. Just hit Enter when you find the one you want to reuse.
 (在按回车键之前，可以按Esc键，然后再用光标对自动显示的内容进行更改，然后按回车键执行操作。)
-
----
-
-

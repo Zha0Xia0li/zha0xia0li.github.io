@@ -40,7 +40,3 @@ tags:
 面对中国互联网的客观现实,Google中国要想突破别无选择.否则,中国将会是Google永久的痛.
 
 作者:方兴东 发表于:博客中国([http://vip.bokee.com](http://vip.bokee.com))
-
----
-
-

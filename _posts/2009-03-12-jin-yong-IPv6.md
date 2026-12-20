@@ -20,7 +20,3 @@ gksu gedit /etc/hosts
 3. Start Firefox and, in the address bar, type about:config. You can ignore the warning that appears about changing settings. In the Filter text field, type ipv6. Then double-click network.dns.disableIPv6 so that it now appears in bold (and you might notice that, at the end of the line, false changes to true). Then close Firefox and reboot
 your computer.
 (打开 firefox, 在地址栏输入 about:config ,在“过滤器”框输入 ipv6。双击“network.dns.disableIPv6“。（双击后，值由false变为ture）关闭firefox 重起系统。)
-
----
-
-

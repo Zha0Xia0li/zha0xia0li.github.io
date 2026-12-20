@@ -18,7 +18,3 @@ tags:
 $ gksu gedit /usr/share/applications/nautilus-folder-handler.desktop
 Scroll to the bottom of the file and look for the line that reads Exec=nautilus --no-desktop %U. Change it so it reads Exec=thunar %U.
 (在底部找到Exec=nautilus --no-desktop %U 这行，将它替换为Exec=thunar %U ，保存后退出。)
-
----
-
-

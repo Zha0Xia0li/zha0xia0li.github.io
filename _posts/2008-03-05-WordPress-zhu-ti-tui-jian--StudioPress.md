@@ -23,7 +23,3 @@ StudioPress是一款非常干净的主题，可在顶部，侧边栏放置3个Go
 Green：
 Orange：
 Red：
-
----
-
-

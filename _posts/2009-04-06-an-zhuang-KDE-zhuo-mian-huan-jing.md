@@ -23,7 +23,3 @@ sudo apt-get remove kubuntu-desktop & sudo apt-get --purge remove kdelibs4c2a & 
 （卸载的比较干净）
 还有几个与KDE相关的东东没有被卸载，在新立得里搜索KDE，把与KDE桌面环境相关的都卸掉就好了。
 最后在清理下系统，sudo apt-get autoremove 。
-
----
-
-

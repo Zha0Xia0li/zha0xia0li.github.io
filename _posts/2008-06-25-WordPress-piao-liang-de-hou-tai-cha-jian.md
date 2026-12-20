@@ -12,7 +12,3 @@ tags:
   [![](/assets/images/2008/06/thumb.jpg)](/uploads/2008/06/.jpg)
 
   Eejoy it !
-
----
-
-

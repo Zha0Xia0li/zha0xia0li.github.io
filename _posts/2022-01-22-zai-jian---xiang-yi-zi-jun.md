@@ -26,7 +26,3 @@ tags:
 ![](/assets/images/2022/01/IMG_6179-scaled.jpg)
 
 还依稀记得那年交房的日子：[https://blog.zhaoxiao.li/archives/4067.html](https://blog.zhaoxiao.li/archives/4067.html)
-
----
-
-

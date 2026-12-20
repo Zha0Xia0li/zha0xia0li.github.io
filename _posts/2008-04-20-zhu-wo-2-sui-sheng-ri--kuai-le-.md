@@ -7,12 +7,8 @@ categories:
 tags:
 - Life
 ---
-[![](/assets/images/2008/04/545645.jpg)](/uploads/2008/04/545645.jpg)
+[![](/assets/images/2008/04/545645.jpg)](/assets/images/2008/04/545645.jpg)
 2年了，从06年至今。我也可谓是一个执着的人，2年这么长的时间还依旧坚持着。现在看看友情链接里，当初同时搞bolg的，绝大部分都死掉了。主要是本人没什么乐趣，或者是上网每天也不知道干什么，但每天却非常想上，所以也就坚持下来了。记录下生活的点滴。
-[![](/assets/images/2008/04/kfejlksdflkj.jpg)](/uploads/2008/04/kfejlksdflkj.jpg)
+[![](/assets/images/2008/04/kfejlksdflkj.jpg)](/assets/images/2008/04/kfejlksdflkj.jpg)
 这是两年来的积累，好佩服自己，平均1.5天发表一篇日志。以后争取每天一篇吧。等我变老的时候，仔细翻阅年轻使做的事情，也更是一种享受呢！
 再次祝福“我”，两岁生日快乐！
-
----
-
-

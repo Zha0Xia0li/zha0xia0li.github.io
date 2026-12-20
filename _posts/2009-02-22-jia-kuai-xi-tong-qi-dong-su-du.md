@@ -36,7 +36,3 @@ In subsequent boots, however, you should see speed improvements.
 Trimming the GNOME startup programs
 use the GNOME Sessions program (System ! Preferences ! Sessions). Ensure the Startup Programs tab is selected and then look through the list for items you might want to prune.
 依次打开“系统-首选项-会话”，取消掉你不会用到或者不需要随机启动的程序。
-
----
-
-

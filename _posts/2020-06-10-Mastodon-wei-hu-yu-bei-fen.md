@@ -54,7 +54,3 @@ sz dump.rdb
 备份Redis是很容易的。Redis会定期将数据写入/var/lib/redis/dump.rdb文件，你只需要复制这个文件就可以了。
 
 PS: 发送文件rz
-
----
-
-

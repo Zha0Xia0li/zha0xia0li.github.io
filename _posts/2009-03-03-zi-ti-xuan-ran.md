@@ -19,7 +19,3 @@ Click System ! Quit ! Logout, and then log back in again. The difference should 
 (重起X，你会发现字体变得更加圆润，字体看起来更加舒服。)
 Bytecode hinting isn’t to everybody’s taste. If you don’t like it, just repeat the steps and enable autohinting again.
 (Bytecode hinting渲染并不是每个人都喜欢。你可以重复上面的步骤重新起用autohinting 。)
-
----
-
-

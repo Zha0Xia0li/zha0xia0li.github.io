@@ -24,7 +24,3 @@ And this is just the beginning. In just a few weeks, we will begin to launch a s
 ●Your own personalized e-mail address: you@thenameyouwant.com -- free
 
 ●New software that is more than a browser -- it’s a breakthrough four-pane design that will revolutionize the way you use the Internet -- free
-
----
-
-

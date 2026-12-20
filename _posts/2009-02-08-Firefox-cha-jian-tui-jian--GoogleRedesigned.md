@@ -10,7 +10,3 @@ tags:
 如果你天天在用Gmail，Google Reader， 那这个插件你一定会喜欢，如图：
 ![](/assets/images/2009/02/gmail.jpg)![](/assets/images/2009/02/gr.jpg)
 [Google Redesigned](http://www.globexdesigns.com/gr/) 是由Globex 设计的一款Firefox插件， 用来改变一些Google 服务的外观。包括Gmail，Google Calendar和Google Reader。
-
----
-
-

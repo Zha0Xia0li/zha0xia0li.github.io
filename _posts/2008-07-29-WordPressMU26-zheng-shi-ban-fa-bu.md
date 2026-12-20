@@ -21,7 +21,3 @@ WordPress MU 2.6 正式版已经放出。WordPress MU 是一款著名的多用�
 - 修复发送第一篇日志的问题。
 此外，还增加了一些系统函数，可供使用者和开发者利用。更详细的更新信息，[可以查看这里](http://ocaoimh.ie/2008/07/28/wordpress-mu-26)。
 中文语言包下载：[http://code.google.com/p/wpcn/downloads/list](http://code.google.com/p/wpcn/downloads/list)
-
----
-
-

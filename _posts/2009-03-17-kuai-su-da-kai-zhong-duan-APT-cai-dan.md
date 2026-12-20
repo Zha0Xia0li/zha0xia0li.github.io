@@ -16,7 +16,3 @@ Type apt-get -v moo to see it
 (再输入apt-get –v moo 看看)
 Then try adding some more vs to see what happens—apt-get -v moo, apt-get -vv moo, apt-get -vvv moo, and so on
 (还可以加入更多的v。apt-get -v moo, apt-get -vv moo, apt-get -vvv moo。)
-
----
-
-

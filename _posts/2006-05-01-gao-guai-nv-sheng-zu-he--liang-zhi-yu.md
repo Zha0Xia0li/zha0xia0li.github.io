@@ -29,7 +29,3 @@ tags:
 对她们，心理有一种莫名的喜欢。呵呵……
 链接：[两只鱼－－新浪blog](http://blog.sina.com.cn/m/twofish)
 附：[后舍男孩－－新浪blog](http://blog.sina.com.cn/m/housheboy)
-
----
-
-

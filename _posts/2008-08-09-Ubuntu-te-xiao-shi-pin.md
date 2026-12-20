@@ -12,7 +12,3 @@ tags:
 ![](/assets/images/2008/08/ubuntulogo.png)
 http://www.tudou.com/programs/view/L0fh3HEMpd0/
 非常酷，最近看奥运会，博客少更新。
-
----
-
-

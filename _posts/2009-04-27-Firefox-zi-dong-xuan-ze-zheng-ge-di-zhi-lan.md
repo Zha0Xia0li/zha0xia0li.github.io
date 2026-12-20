@@ -13,7 +13,3 @@ tags:
 2、 在过滤器文本框中输入 “browser.urlbar.clickSelectsAll”。
 3、 把值切换为“true”。
 4、 重启Firefox。
-
----
-
-

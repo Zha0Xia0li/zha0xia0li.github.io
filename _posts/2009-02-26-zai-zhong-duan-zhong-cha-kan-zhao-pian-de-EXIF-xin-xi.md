@@ -10,7 +10,3 @@ tags:
 12、View all of a digital photo’s technical information（在终端中察看照片的EXIF信息）
 use Synaptic to install the exif package. Then, to view the EXIF information, simply type exif photo.jpg, replacing photo.jpg with the name of the file.
 （用新立得安装exif ，然后通过输入exif photo.jpg 察看照片EXIF信息。）
-
----
-
-

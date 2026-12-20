@@ -26,7 +26,3 @@ menu that appears when you right-click an image file
 （通过新立得安装nautilus-wallpaper ，右键选中所要设为桌面壁纸的图片，选择“设置为壁纸”即可。（安装后需登出后再登入））
 3、添加“设为桌面壁纸”脚本
 在下载将图片设置为壁纸脚本，解压后将其保存到/home/.gnome2/nautilus-scrips下。在右键就会多出“脚本-将图片设置为壁纸“的选项。只需在要设置为壁纸的图片上点右键即可。
-
----
-
-

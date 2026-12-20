@@ -8,9 +8,5 @@ tags:
 - jekyll
 ---
 看图说话.
-[![](/assets/images/2008/04/7k1mgno5.jpg)](/uploads/2008/04/7k1mgno5.jpg)
-[![](/assets/images/2008/04/9s275zl5.jpg)](/uploads/2008/04/9s275zl5.jpg)[![](/assets/images/2008/04/43hg5ejk.jpg)](/uploads/2008/04/43hg5ejk.jpg)[![](/assets/images/2008/04/akahpn3b.jpg)](/uploads/2008/04/akahpn3b.jpg)[![](/assets/images/2008/04/fcy98nou.jpg)](/uploads/2008/04/fcy98nou.jpg)[![](/assets/images/2008/04/npzlqoai-300x200.jpg)](/uploads/2008/04/npzlqoai.jpg)[![](/assets/images/2008/04/zprhvlhh.jpg)](/uploads/2008/04/zprhvlhh.jpg)
-
----
-
-
+[![](/assets/images/2008/04/7k1mgno5.jpg)](/assets/images/2008/04/7k1mgno5.jpg)
+[![](/assets/images/2008/04/9s275zl5.jpg)](/assets/images/2008/04/9s275zl5.jpg)[![](/assets/images/2008/04/43hg5ejk.jpg)](/assets/images/2008/04/43hg5ejk.jpg)[![](/assets/images/2008/04/akahpn3b.jpg)](/assets/images/2008/04/akahpn3b.jpg)[![](/assets/images/2008/04/fcy98nou.jpg)](/assets/images/2008/04/fcy98nou.jpg)[![](/assets/images/2008/04/npzlqoai-300x200.jpg)](/uploads/2008/04/npzlqoai.jpg)[![](/assets/images/2008/04/zprhvlhh.jpg)](/assets/images/2008/04/zprhvlhh.jpg)

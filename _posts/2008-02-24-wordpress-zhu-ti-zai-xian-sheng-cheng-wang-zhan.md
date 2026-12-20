@@ -51,7 +51,3 @@ Wordpress Theme Generator
 [Wordpress Theme Generator](http://www.yvoschaap.com/wpthemegen/) 很酷的在线Wordpress主题生成网站。可自定义blog名称，body大小，侧边栏的位置和大小，添加第三栏，修改菜单布局，颜色和文本，添加标签云，存档和搜索框等等。
 
 [原帖](http://www.bjnahan.net/post/372.html)
-
----
-
-

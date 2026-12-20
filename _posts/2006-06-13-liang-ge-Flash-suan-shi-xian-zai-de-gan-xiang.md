@@ -12,7 +12,3 @@ tags:
 大学马上就要结束了，这四年啊……[http://www.pconline.com.cn/pcedu/carton/mtv/0504/flash/050430guradute.swf](http://www.pconline.com.cn/pcedu/carton/mtv/0504/flash/050430guradute.swf)
 
 昨天拍了毕业照，大学的生活就要画上句号了。
-
----
-
-

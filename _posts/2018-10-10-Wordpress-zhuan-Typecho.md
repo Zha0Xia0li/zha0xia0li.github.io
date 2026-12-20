@@ -20,7 +20,3 @@ tags:
 DEMO如本站： [https://yantou.site/](https://yantou.site/)
 
 Notice: 其实本人并不推荐做这种转换。wordpress虽然臃肿，但这么多年来的持续更新，丰富的模板和插件， 是typecho所不能及的。typecho 3年未更新，去年突然诈尸了。还不知道能活多久。
-
----
-
-

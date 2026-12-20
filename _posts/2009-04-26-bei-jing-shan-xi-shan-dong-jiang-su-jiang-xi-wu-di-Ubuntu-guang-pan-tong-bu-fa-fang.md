@@ -37,7 +37,3 @@ Linux桌面中文网
     http://linuxdesktop.cn
 Solidot奇客资讯
     http://solidot.org
-
----
-
-

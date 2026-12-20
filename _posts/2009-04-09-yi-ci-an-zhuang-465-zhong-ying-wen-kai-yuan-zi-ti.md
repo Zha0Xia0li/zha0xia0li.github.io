@@ -17,7 +17,3 @@ deb http://ppa.launchpad.net/corenominal/ubuntu hardy main
 Click the Add Sources button, then the Close button, and, when prompted, agree to reload the package lists. Then use Synaptic to search for and install the ttf-aenigma package. Once installed the fonts will be available for use straight away in all applications.
 （然后点“添加源”，关闭。软件重新更新软件源列表。
 用新立得搜索并安装ttf-aenigma，安装完成后系统会自动配置并激活字体。）
-
----
-
-

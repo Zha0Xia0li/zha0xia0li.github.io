@@ -16,7 +16,3 @@ tags:
 看这里这里，[先领1888元代金券](https://promotion.aliyun.com/ntms/yunparter/invite.html?userCode=f4g5jgrl)。
 新用户注册优惠： [这里](https://m.aliyun.com/act/team1111/?&msctype=sms&mscareaid=cn&mscsiteid=cn&mscmsgid=6680118102900046607&&spm=a2c4i.12153480.zh-cnc.1&&short_name=f1.X3Bl8&app=chrome&visa=701e9209f542c59d#/)
 老用户加团，分享[百万红包](https://m.aliyun.com/act/team1111/#/share?params=N.EN2hxhpNQG.bsrb3oop)。
-
----
-
-

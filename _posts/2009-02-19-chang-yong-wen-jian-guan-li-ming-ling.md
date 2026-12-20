@@ -4,7 +4,8 @@ date: '2009-02-19 00:00:00'
 slug: chang-yong-wen-jian-guan-li-ming-ling
 categories:
 - 杂项
-tags: []
+tags:
+- Linux
 ---
 ls 列出当前文件夹下的文件和文件夹
 -l : 显示关于文件或文件夹的详细信息
@@ -24,7 +25,3 @@ mkdir 新建文件夹
 例如: mkdir newfolder
 less 显示文本文档内容 键盘上/下方向键滚动屏幕，Esc键退出。
 例如: less file.txt
-
----
-
-

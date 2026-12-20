@@ -7,8 +7,4 @@ categories:
 tags:
 - jekyll
 ---
-[![](/assets/images/2008/08/2772915826_8392f4b46b.jpg)](/uploads/2008/08/2772915826_8392f4b46b.jpg)
-
----
-
-
+[![](/assets/images/2008/08/2772915826_8392f4b46b.jpg)](/assets/images/2008/08/2772915826_8392f4b46b.jpg)

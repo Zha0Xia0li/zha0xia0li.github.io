@@ -62,7 +62,3 @@ PJBLOG 2007元旦版技术支持：[http://pjblog.yyld.net](http://pjblog.yyld.n
 PJBLOG活动地址：[http://bbs.pjhome.net/thread-14202-1-1.html](http://bbs.pjhome.net/thread-14202-1-1.html)
 
 CC视频联盟活动地址：[http://bbs.bokecc.com/thread-2837-1-1.html](http://bbs.bokecc.com/thread-2837-1-1.html)
-
----
-
-

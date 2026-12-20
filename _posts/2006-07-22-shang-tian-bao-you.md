@@ -4,7 +4,8 @@ date: '2006-07-22 00:00:00'
 slug: shang-tian-bao-you
 categories:
 - 杂项
-tags: []
+tags:
+- Life
 ---
 May God Bless Me !
 
@@ -17,7 +18,3 @@ May God Bless Me !
 打电话过去问，说要等一周。还有些希望，不过不大。继续等待-------
 
 8/10希望彻底破灭！
-
----
-
-

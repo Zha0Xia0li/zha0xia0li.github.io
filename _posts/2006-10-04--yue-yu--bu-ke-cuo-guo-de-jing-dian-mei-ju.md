@@ -4,7 +4,8 @@ date: '2006-10-04 00:00:00'
 slug: -yue-yu--bu-ke-cuo-guo-de-jing-dian-mei-ju
 categories:
 - 爱情
-tags: []
+tags:
+- 美剧
 ---
 ![](/assets/images/2007/12/w2006104115441.jpg)
 
@@ -29,7 +30,3 @@ tags: []
 　　与此同时，迈克尔在狱中艰难地准备着越狱计划，意想不到的人和事接连出现在通向自由的道路上。
 
 PS:现在已经出到第二季的第七集了。
-
----
-
-

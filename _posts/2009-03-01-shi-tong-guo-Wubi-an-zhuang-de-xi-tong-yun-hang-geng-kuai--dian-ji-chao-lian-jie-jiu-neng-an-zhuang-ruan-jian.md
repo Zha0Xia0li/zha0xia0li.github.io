@@ -15,7 +15,3 @@ defragmenting the disk after/before installing Ubuntu using Wubi
 20、Create website or email links that automatically install software（点击超链接就能安装软件）
 click the “create link” button on the webpage or within the email and then type apt:packagename in the URL field
 (在超文本文件中，点右键选择“创建超链接”，然后再URL field里输入apt:packagename即可。（文件名一定要正确）)
-
----
-
-

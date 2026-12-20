@@ -14,7 +14,3 @@ tags:
 《豪杰春香》 《Only You》
 [](http://image2.sina.com.cn/ent/v/j/f/hjcx/U102P28T17D2582F229DT20050221165732.jpg)
 女主角都是韓彩英。真的有些扣人心弦。看完后给人渴望甜蜜爱情的感觉。
-
----
-
-

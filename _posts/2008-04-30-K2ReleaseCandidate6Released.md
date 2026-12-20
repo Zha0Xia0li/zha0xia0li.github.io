@@ -27,7 +27,3 @@ New features:
 	- Various [bug fixes](http://code.google.com/p/kaytwo/source/list).
 
 Download: [K2 Release Candidate 6](http://kaytwo.googlecode.com/files/K2%20Release%20Candidate%206.zip).
-
----
-
-

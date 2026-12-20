@@ -14,13 +14,13 @@ tags:
 Hello,
 We are ready for you to create your Google Analytics account! Please follow the instructions below to redeem your invitation code.
 
---------------------------------------------------------------------------------
+---
 
 Notice: If your site receives more than 5 million pageviews per month, you must have a linked AdWords account with at least one active campaign. Use Option 1 below to automatically link your AdWords account.
 
 If your site receives more than 5 million pageviews per day, please contact us by replying to this message before signing up so that we can ensure proper capacity planning.
 
---------------------------------------------------------------------------------
+---
 
 Option 1: If you have an AdWords account
 
@@ -52,7 +52,7 @@ When prompted for your unique invitation code, enter the characters below:
 
 O2MO-XRIHJ-FRWM
 
---------------------------------------------------------------------------------
+---
 
 Thanks for your interest in Google Analytics! For additional questions about goals, filters, tracking and more, please visit the Analytics Help Center. If you're unable to find an answer to your question on our site, feel free to reply to this email.
 
@@ -61,7 +61,3 @@ Once you've installed Google Analytics, we invite you to explore the content in 
 Sincerely,
 
 The Google Analytics Team
-
----
-
-

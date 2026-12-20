@@ -10,7 +10,3 @@ tags:
 ![](/assets/images/2009/02/boy.jpg)![](/assets/images/2009/02/girl.jpg)
 哈哈，Havxi 和 Aven将来生的孩子好丑阿，怎么看都想是非洲人阿。呵呵，一个玩笑。
 你可以来[这里](http://www.makemebabies.com/)测试下你和你的他（她）将来生的孩子是什么样子的，为了防止出现我这样的结果，一定要找个好看的照片阿。
-
----
-
-

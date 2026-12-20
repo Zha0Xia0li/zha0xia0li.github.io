@@ -46,7 +46,3 @@ return false;
 
 上传，刷新，竟然显示中文了。问题的根源原来是Wordpress在64位的CPU下（linux系统）运行时，由于PHP-gettext解析.mo语言文件出错，以至于Wordpress在使用中文版本时失败。这是由于PHP-gettext在加载.mo文件时，没有正确匹配验证位导致stream自动关闭。详细请看此文。
 原文出自: [http://www.uugrass.com/archives/wordpress-meyu-chinese-character-solve/](http://www.uugrass.com/archives/wordpress-meyu-chinese-character-solve/)
-
----
-
-

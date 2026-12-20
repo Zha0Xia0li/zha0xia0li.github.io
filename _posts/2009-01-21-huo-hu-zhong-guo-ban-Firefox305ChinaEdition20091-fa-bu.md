@@ -23,7 +23,3 @@ tags:
 ![](/assets/images/2009/01/1152540631331404.gif)
 
 下载:[火狐中国版 Firefox 3.0.5 China Edition 2009.1 ](http://dl1.g-fox.cn/chinaedition/releases/zh-CN/FirefoxChinaEdition%202009.1.exe)
-
----
-
-

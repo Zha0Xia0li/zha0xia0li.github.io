@@ -21,7 +21,3 @@ yum install curl ca-certificates -y && curl -sSL https://raw.githubusercontent.c
 4. 安装人们推荐的软件，例如浏览器和输入法。（包含Chrome，Firefox）
 5. 安装远程桌面客户端。（支持RDP/SSH/NX/SFTP/VNC/XDMCP协议）
 [![](/assets/images/2018/11/95420C56-C9AF-4513-B950-8687C9716386-450x338.jpeg)](/uploads/2018/11/95420C56-C9AF-4513-B950-8687C9716386.jpeg)
-
----
-
-

@@ -4,7 +4,9 @@ date: '2007-03-10 00:00:00'
 slug: niu-niu-lao-po--sheng-ri-kuai-le-
 categories:
 - 生活
-tags: []
+tags:
+- 节日
+- 感情
 ---
 ![](/assets/images/2007/12/w20073132237271.jpg)
 亲爱的妞妞老婆，生日快乐哦！又长一岁了呢！
@@ -14,7 +16,3 @@ tags: []
 祝愿老婆：越来越漂亮，少生点气，少些烦躁哦！Every day ，都开开心心的！
 
 HOHO！
-
----
-
-

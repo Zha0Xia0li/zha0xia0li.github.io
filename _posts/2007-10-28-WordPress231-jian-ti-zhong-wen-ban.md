@@ -33,7 +33,3 @@ WordPress 中文团队从昨天下午到现在一直在更新中文版并修正�
 	- 在浏览器中打开 [http://您博客地址/wp-admin/upgrade.php](http://您博客地址/wp-admin/upgrade.php)；
 
 	- 升级完成。
-
----
-
-

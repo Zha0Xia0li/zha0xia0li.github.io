@@ -29,7 +29,3 @@ IDC前线](http://www.skpay.com/)
 组件支持:AspJpeg1.5.0.0/AspUpload3.0.0.3/动易2005
 防火墙:所有空间均配置软硬件防火墙
 空间演示：[http://bbs.blog.zhaoxiao.li/](http://bbs.blog.zhaoxiao.li/)
-
----
-
-

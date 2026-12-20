@@ -27,12 +27,8 @@ tags:
  电池类型 6芯锂电池
  工作时间(小时) 2-3小时左右，具体时间视使用环境而定小时
 
-[![](/assets/images/2008/04/1_1.jpg)](/uploads/2008/04/1_1.jpg)[![](/assets/images/2008/04/1_2.jpg)](/uploads/2008/04/1_2.jpg)[![](/assets/images/2008/04/1_3.jpg)](/uploads/2008/04/1_3.jpg)[![](/assets/images/2008/04/1_4.jpg)](/uploads/2008/04/1_4.jpg)[![](/assets/images/2008/04/1_7.jpg)](/uploads/2008/04/1_7.jpg)
+[![](/assets/images/2008/04/1_1.jpg)](/assets/images/2008/04/1_1.jpg)[![](/assets/images/2008/04/1_2.jpg)](/assets/images/2008/04/1_2.jpg)[![](/assets/images/2008/04/1_3.jpg)](/assets/images/2008/04/1_3.jpg)[![](/assets/images/2008/04/1_4.jpg)](/assets/images/2008/04/1_4.jpg)[![](/assets/images/2008/04/1_7.jpg)](/assets/images/2008/04/1_7.jpg)
 
 下面来看看偶的老爷机：
 
-[![](/assets/images/2008/04/1_5.jpg)](/uploads/2008/04/1_5.jpg)[![](/assets/images/2008/04/1_6.jpg)](/uploads/2008/04/1_6.jpg)
-
----
-
-
+[![](/assets/images/2008/04/1_5.jpg)](/assets/images/2008/04/1_5.jpg)[![](/assets/images/2008/04/1_6.jpg)](/assets/images/2008/04/1_6.jpg)

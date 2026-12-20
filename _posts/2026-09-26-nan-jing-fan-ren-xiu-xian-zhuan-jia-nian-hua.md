@@ -32,7 +32,3 @@ tags:
 ![](/assets/images/2026/09/IMG_5864.jpg)
 ![](/assets/images/2026/09/IMG_5867.jpg)
 ![](/assets/images/2026/09/IMG_5870.jpg)
-
----
-
-

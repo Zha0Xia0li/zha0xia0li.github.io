@@ -32,7 +32,3 @@ Source Code
 [ubuntu-tweak_0.4.6.orig.tar.gz](http://ubuntu-tweak.googlecode.com/files/ubuntu-tweak_0.4.6.orig.tar.gz)
 Deb package for all
 [ubuntu-tweak_0.4.6-1~intrepid1_all.deb](http://ubuntu-tweak.googlecode.com/files/ubuntu-tweak_0.4.6-1%7Eintrepid1_all.deb)
-
----
-
-

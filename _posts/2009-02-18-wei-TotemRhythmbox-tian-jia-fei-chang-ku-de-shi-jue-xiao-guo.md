@@ -15,7 +15,3 @@ In Totem,click Edit ! Preferences,select the Display tab in the dialog that appe
 （Totem,依次点击“编辑-首选项-显示”，在“可视化类型”的下拉菜单里选择你喜欢的。）
 In RhythmBox, click View ! Visualization to start the animation and then select from the dropdown list beneath the visualization
 （RhythmBox,点击“察看"勾选“可视化”。）
-
----
-
-

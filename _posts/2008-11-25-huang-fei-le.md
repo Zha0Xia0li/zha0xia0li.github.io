@@ -22,7 +22,3 @@ tags:
 也许，我需要好好调节下自己。自己在Wistron干了8个多月的时候也出现了这种情况。而现在，又有些苗头了。
 现在经济真的好危机，做好自己的本职工作吧。
 下个月，我打算换掉[饭否](http://fanfou.com/havxi)，用[Twitter](http://twitter.com/havx)来记录我的迷你blog，欢迎大叫follow阿。愿意的，请留下你的Twitter地址。
-
----
-
-

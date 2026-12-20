@@ -4,7 +4,8 @@ date: '2006-06-01 00:00:00'
 slug: shou-gong-zhi-zuo-qing-li-xi-tong-la-ji-wen-jian-de-BAT-wen-jian
 categories:
 - 杂项
-tags: []
+tags:
+- 软件
 ---
 新建一个记事本，然后写上
     @echo off
@@ -32,7 +33,3 @@ ecent."
 
 保存后，把记事本改为 清理垃圾文件.BAT
 执行即可马上看到效果哦。 是不是很方便……
-
----
-
-

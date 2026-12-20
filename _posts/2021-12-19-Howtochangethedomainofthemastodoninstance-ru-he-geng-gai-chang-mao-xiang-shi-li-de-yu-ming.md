@@ -24,7 +24,3 @@ nano /etc/nginx/sites-available/mastodon
 sudo certbot delete
 6. 为新域名重新申请SSL证书
 certbot --nginx -d example.com
-
----
-
-

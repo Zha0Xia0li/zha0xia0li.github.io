@@ -8,7 +8,3 @@ tags:
 - Google
 ---
 ![](/assets/images/2007/12/174.gif)前几天刚刚看到有报道说中文的gmail也要出gtalk了，今天登陆信箱的时候发现已经有了。
-
----
-
-

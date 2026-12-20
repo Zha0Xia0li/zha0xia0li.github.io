@@ -86,7 +86,3 @@ MSN新域名 @live.com 和 @windowslive.com 即将上线
 6月20日,微软会向用户推出新的Windows Live ID:@live.com 和 @windowslive.com.这两个域名将在可以你申请Windows Live Mail电子邮箱和Windows Live Messenger和保存Windows Live Family Safety设置时得到.用途和原Passport(现称Windows Live ID)一样.
 
 用惯了Hotmail.com和MSN.com的朋友是否会对新的域名感兴趣而去再注册一个呢?在这里提供一个好消息,微软还可能会提供一个数据转移解决方案,让你把旧ID上的信息复制到新的ID上.
-
----
-
-

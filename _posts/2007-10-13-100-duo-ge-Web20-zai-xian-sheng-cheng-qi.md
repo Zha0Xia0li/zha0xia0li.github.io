@@ -412,7 +412,3 @@ Misc. generators
 	- [iCapture](http://www.danvine.com/icapture/) Safari Screenshots
 
 	- [Screenshot Generator](http://www.fundisom.com/g5/) Screenshot generator to see your site on a Macintosh G5 in Safari, MacIE or Mozill
-
----
-
-

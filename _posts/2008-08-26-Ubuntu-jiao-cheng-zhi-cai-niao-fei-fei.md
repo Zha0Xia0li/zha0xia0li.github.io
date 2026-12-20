@@ -266,7 +266,3 @@ sudo apt-get install screenlets
 Ubuntu之菜鸟飞飞.doc下载：[http://www.rayfile.com/files/6295a130-7361-11dd-8b9d-0014221b798a/](http://www.rayfile.com/files/6295a130-7361-11dd-8b9d-0014221b798a/)
 Ubuntu之菜鸟飞飞.odt下载：[http://www.rayfile.com/files/629c5668-7361-11dd-a346-0014221b798a/](http://www.rayfile.com/files/629c5668-7361-11dd-a346-0014221b798a/)
 Ubuntu之菜鸟飞飞.pdf下载：[http://www.rayfile.com/files/62a70947-7361-11dd-b836-0014221b798a/](http://www.rayfile.com/files/62a70947-7361-11dd-b836-0014221b798a/)
-
----
-
-

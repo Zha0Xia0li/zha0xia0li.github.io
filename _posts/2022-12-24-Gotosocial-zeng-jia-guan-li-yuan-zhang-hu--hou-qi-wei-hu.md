@@ -35,7 +35,3 @@ containrrr/watchtower -c \
 内容来源：
 [https://zhuanlan.zhihu.com/p/531358936?utm_id=0](https://zhuanlan.zhihu.com/p/531358936?utm_id=0)
 [https://docs.gotosocial.org/en/latest/installation_guide/docker/](https://docs.gotosocial.org/en/latest/installation_guide/docker/)
-
----
-
-

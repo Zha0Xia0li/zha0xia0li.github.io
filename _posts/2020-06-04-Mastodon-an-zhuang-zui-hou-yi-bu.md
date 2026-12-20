@@ -19,7 +19,3 @@ systemctl enable mastodon-streaming
 
 Notes (also for the docs):
 Not all shells accept auto-completion for systemctl and are just trying to start a service named mastodon- (where the \x2a is the escaped ascii code from )
-
----
-
-

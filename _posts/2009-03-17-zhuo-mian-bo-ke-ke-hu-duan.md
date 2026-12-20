@@ -17,7 +17,3 @@ The program is designed to work with blogs hosted at Blogger.com, Advogato, or L
 （它可以支持Blogger.com,advogato, Live Journal,Movable Type,Pyblosxon 和WordPress博客。）
 When it runs for the first time, the program will ask you to setup your blog details.
 （程序第一次运行时，需根据你的博客类型对其进行配置。）
-
----
-
-

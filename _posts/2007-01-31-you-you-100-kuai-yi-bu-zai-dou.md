@@ -4,7 +4,8 @@ date: '2007-01-31 00:00:00'
 slug: you-you-100-kuai-yi-bu-zai-dou
 categories:
 - 爱情
-tags: []
+tags:
+- Life
 ---
 ![](/assets/images/2007/12/10.jpg)
 呜呜呜……又有100块被抢劫了。
@@ -16,7 +17,3 @@ tags: []
 这次去了，一定要猛吃，能吃多少就吃多少。争取把100块给吃回来。不能再客气了！
 
 我可怜的100块[phone]
-
----
-
-

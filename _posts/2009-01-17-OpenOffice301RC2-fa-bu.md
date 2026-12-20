@@ -12,7 +12,3 @@ OpenOffice是个整合性的软件，里面包含了许许多多的工具，其�
 
 查看:[OpenOffice.org 3.0.1 Release Candidate 2 - Release Notes](http://development.openoffice.org/releases/3.0.1rc2.html)
 下载:[OpenOffice 3.0.1 RC2](http://download.openoffice.org/680/index.html)
-
----
-
-

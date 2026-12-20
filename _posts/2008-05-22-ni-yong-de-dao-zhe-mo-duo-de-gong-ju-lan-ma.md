@@ -8,8 +8,4 @@ tags:
 - 软件
 ---
 看图说话，真是个猛人。
-[![](/assets/images/2008/05/iemess2_2.jpg)](/uploads/2008/05/iemess2_2.jpg)
-
----
-
-
+[![](/assets/images/2008/05/iemess2_2.jpg)](/assets/images/2008/05/iemess2_2.jpg)

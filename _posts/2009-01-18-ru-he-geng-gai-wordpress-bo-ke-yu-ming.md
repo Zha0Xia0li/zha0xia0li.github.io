@@ -39,7 +39,3 @@ SQL替换命令解析：
  UPDATE wp_posts SET pinged = REPLACE(pinged,’替换内容’,'替换值’);
  UPDATE wp_posts SET to_ping = REPLACE(to_ping,’替换内容’,'替换值’);
 到这里，全部完成了。
-
----
-
-

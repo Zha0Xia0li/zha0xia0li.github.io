@@ -26,7 +26,3 @@ PJBlog 谢谢你，PJBlogger 谢谢你们（puterjam 之言）
 最后也祝愿更换了Blog的朋友，希望[PJBlog2](http://www.pjhome.net/default.asp?id=333)能给你带来一个美好的回忆。
 
 除了无奈，依然很无奈。
-
----
-
-

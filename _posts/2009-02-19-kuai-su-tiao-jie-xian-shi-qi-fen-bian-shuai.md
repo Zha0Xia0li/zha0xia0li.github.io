@@ -17,7 +17,3 @@ use Synaptic to search for and install resapplet，then click System ! Preferenc
 (通过新立得搜索并安装resapplet，然后点“系统-首选项-会话-启动程序，点“添加“，在名称里输入resapplet，命令里留空，确定后关闭，重起X。)
 The new icon will then appear besides NetworkMonitor in the notification area. Clicking it will reveal a list of possible resolutions that you can choose-from.
 (在桌面右上角地通知区域、网络连接图标旁的那个图标，点击她就可以来快速地调节显示器分辩率。)
-
----
-
-

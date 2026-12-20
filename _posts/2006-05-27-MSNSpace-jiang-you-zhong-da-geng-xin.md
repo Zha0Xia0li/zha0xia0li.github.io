@@ -17,7 +17,3 @@ tags:
 从官方BLOG获悉,6月5日,MSN Space 的地址将由"[http://spaces.msn.com/用户名"变为"http://用户名.spaces.msn.com"](http://spaces.msn.com/用户名)
 
 在今夏，msn将给我的带来惊喜！
-
----
-
-

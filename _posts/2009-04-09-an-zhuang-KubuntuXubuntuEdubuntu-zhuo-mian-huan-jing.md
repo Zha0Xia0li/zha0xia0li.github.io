@@ -14,7 +14,3 @@ To switch to Kubuntu, Xubuntu, or Edubuntu, use Synaptic to search for and insta
 （用新立得搜索并安装kubuntu-desktop,xubuntu-desktop,edubuntu-desktop(如果你想安装KDE4，搜索安装kubuntu-kde4-desktop)。相关的软件也会被安装。）
 To use Kubuntu or Xubuntu instead of GNOME, log out and click the Options button at the bottom left of the login screen. Then click Select Session, and select KDE or XFCE from the menu. To return to the GNOME desktop, repeat this step and select GNOME instead.
 （使用，登出系统，点击“选项”，“选择会话”（选到你要登陆的桌面环境），登入系统。）
-
----
-
-

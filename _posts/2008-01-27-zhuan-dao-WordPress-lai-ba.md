@@ -26,50 +26,46 @@ http://utombox.com/import-to-wordpress/
 http://www.awflasher.com/blog/archives/800
 http://www.paozhuan.cn/97
 
-------------------
+---
 Bo-blog
 
 http://www.ajun.net/2006/09/moving-from-bo-blog-to-wordpress/
 
-------------------
+---
 Z-blog
 
 http://www.playmyself.com/about-this-blog/z_blog_to_wordpress.html
 http://www.classicning.com/blog/post/198.html
 
-------------------
+---
 
 LBS
 
 http://www.voidpage.com/blog/2007/10/asp-to-wordpress-tool.html
 http://www.awflasher.com/blog/archives/670
 
-------------------
+---
 
 Blogbus
 
 http://bingu.net/blog/308/update-blogbus-to-wordpress/
 
-------------------
+---
 
 Live Space
 
 http://blog.syx86.cn/?p=172
 
-------------------
+---
 
 Drupal
 
 http://www.kdolphin.com/581
 
-------------------
+---
 
 Sablog
 
 [http://utombox.com/import-to-wordpress/](http://utombox.com/import-to-wordpress/)
 
 转自:[WordPress论坛](http://wordpress.org.cn/forums/)
-
----
-
-

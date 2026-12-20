@@ -4,7 +4,8 @@ date: '2006-10-30 00:00:00'
 slug: -yue-yu--di-er-ji-di-ba-ji--xia-zai
 categories:
 - 杂项
-tags: []
+tags:
+- 美剧
 ---
 ![](/assets/images/2007/12/w200610411544.jpg)
 
@@ -45,7 +46,3 @@ Sarah Wayne Callies as 唐克雷蒂 ·莎拉
 他们的命运会如何？幕后的黑手是否会受到惩罚？欢迎继续收看《越狱》第二季——亡命天涯……
 
 下载地址：(迅雷下载)thunder://QUFmdHA6Ly8xMDI0MTo5OUAyMTkuMTQ3LjE3LjE4Ny9Qcmlzb24uQnJlYWsuU2Vhc29uMi5FUDA4X0NOWFAouN/H5c76LdbQzsTX1sS7KS5ybXZiWlo=
-
----
-
-

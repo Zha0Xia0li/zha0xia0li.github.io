@@ -17,7 +17,3 @@ tags:
 ![](/assets/images/2022/12/0e6600418fb6a8fc297ab1f600d980f.jpg)
 
 ![](/uploads/2022/12/6978585ce3371e4dcd6c8075a61b76f.jpg)
-
----
-
-

@@ -10,8 +10,4 @@ tags:
 ---
 恭喜成功升级（好像没什么值得好恭喜的哦），不过这次升级方式有点特殊，是在我的Ubuntu8.04下升级的，用的软件是FileZilla FTP。期待2.7的到来吧。
 来张我系统的图看看：
-[![](/assets/images/2008/08/screenshot.png)](/uploads/2008/08/screenshot.png)
-
----
-
-
+[![](/assets/images/2008/08/screenshot.png)](/assets/images/2008/08/screenshot.png)

@@ -34,7 +34,3 @@ It seems the pressure from top really makes people take it seriously. These days
 If you ask me how I feel, as a blogger in China, I would say I am very very very frustrated about it.
 
    Posted by [Jian Shuo Wang](http://home.wangjianshuo.com/archives/20040218_about_jian_shuo_wang.htm) at September  4, 2007 10:14 PM
-
----
-
-

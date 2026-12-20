@@ -103,7 +103,3 @@ $show_excerpt_in_title：是(true)，摘要显示于文章链接的title；否(f
 激活这个插件后，输出的就是真正截断的摘要了。
 
 原帖为：[http://yanfeng.org/blog/wordpress/kit/](http://yanfeng.org/blog/wordpress/kit/)
-
----
-
-

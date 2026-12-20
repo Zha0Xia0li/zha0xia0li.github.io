@@ -104,7 +104,3 @@ K-Meleon:
 Dillo:
 
 　　你从心底就是一个喜欢低资源占用的人，你喜欢让你的程序更加小巧和快速。你最喜欢运行IceWM或Windowmaker，同时嘲笑那些臃肿的桌面环境像KDE或Gnome。你以本地Linux/BSD guru著称。
-
----
-
-

@@ -35,7 +35,3 @@ Gartner 的 Smith 说，他明白 Ballmer 和 Ellison 批评云计算是出于�
 
 本文国际来源：[http://www.internetnews.com/software/article.php/3775346/What+Does+Cloud+Computing+Mean+Exactly.htm](http://www.internetnews.com/software/article.php/3775346/What+Does+Cloud+Computing+Mean+Exactly.htm)
 中文翻译：[COMSHARP CMS](http://www.comsharp.com/)
-
----
-
-

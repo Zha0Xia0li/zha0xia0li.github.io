@@ -12,7 +12,3 @@ tags:
 欢迎大家积极测试，有问题可以留言，老生常谈的一句话：这个版本的程序主要是完成了WordPress主题的后台搜索、预览、安装。
 WordPress 2.8 RC1下载地址：[http://wordpress.org/wordpress-2.8-RC1.zip](http://wordpress.org/wordpress-2.8-RC1.zip)
 Wopus版：[WordPress 2.8 RC1的中文包](http://wopus.googlecode.com/files/wordpress_2.8_RC1.languages.pack.wopus.zip)。
-
----
-
-

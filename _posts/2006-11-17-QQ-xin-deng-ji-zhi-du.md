@@ -4,7 +4,8 @@ date: '2006-11-17 00:00:00'
 slug: QQ-xin-deng-ji-zhi-du
 categories:
 - 网络
-tags: []
+tags:
+- 软件
 ---
 近日在QQ官方论坛,有人称收到了腾讯的调查,爆出QQ将改革现有等级制度.从帖子内容及放出图片来看,主要变化有:
 
@@ -33,7 +34,3 @@ QQ官方论坛原帖地址
 [QQ新等级官方意见调查](http://survey.qq.com/cgi-bin/submitsurvey?id=937&qpage=1&page=1&rm=4aPwExj96&ADUIN=205168&ADSESSION=1163582277&ADTAG=CL)
 
 PS:TMD，NND。这不是明显欺负我们穷人吗，不给钱，升级就慢。MD，腾讯是不是想钱想疯了，真是到了有钱能使磨推鬼的年代了。NND.老子用MSN好了。
-
----
-
-

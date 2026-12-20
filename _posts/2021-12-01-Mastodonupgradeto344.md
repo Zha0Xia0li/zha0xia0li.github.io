@@ -18,7 +18,3 @@ git config --global user.email "zhaoxiaoli@foxmail.com"
 git stash
 git fetch --tags
 git checkout v3.4.4
-
----
-
-

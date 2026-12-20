@@ -17,7 +17,3 @@ Once the ISO image is mounted, an icon for it will automatically appear on the d
 （挂载后，你就能在桌面上看到相应的图标了）
 To unmount the image, type sudo umount /media/ISO in the terminal window.
 （使用sudo umount /media/ISO 卸载镜像文件）
-
----
-
-

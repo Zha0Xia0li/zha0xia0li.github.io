@@ -63,7 +63,3 @@ tags:
 优点：操作并不太复杂（我估计几天后一定会出现全自动傻瓜包），激活之后跟正版的oem vista没有区别。
 缺点：在windows下安装驱动，有可能导致系统稳定性降低，而且目前此法不支持64位vista。由于跟timestop一样也是加载驱动，很可能微软在未来的某次更新之后封杀此法。
 使用方法：参见[http://www.cnbeta.com/modules.php?name=News&file=article&sid=23285](http://www.cnbeta.com/modules.php?name=News&file=article&sid=23285)[](http://www.vistafans.com/thread-111950-1-1.html)
-
----
-
-

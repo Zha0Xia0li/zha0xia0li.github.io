@@ -36,7 +36,3 @@ tags:
 ![](/assets/images/2022/12/30314c504d4a7fedc72d5a22d3c8610.jpg)
 
 ![](/assets/images/2022/12/c35a9217aa6ee0668e0673d69639047.jpg)
-
----
-
-

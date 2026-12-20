@@ -25,7 +25,3 @@ readme.html 文件：对该说明文档进行完全汉化。
     上传所有新文件；
     在浏览器中打开 http://您博客地址/wp-admin/upgrade.php；
     升级完成。
-
----
-
-

@@ -48,7 +48,3 @@ tags:
 原文：[fadtastic.net](http://www.fadtastic.net)
 译者：[Peterzsk](http://zsk.akaka.com.cn/)
 译文原地址：[http://zsk.akaka.com.cn/2007/06/25-way-to-improve-web/](http://zsk.akaka.com.cn/2007/06/25-way-to-improve-web/)
-
----
-
-

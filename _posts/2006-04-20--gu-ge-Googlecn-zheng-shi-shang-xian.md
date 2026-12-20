@@ -11,7 +11,3 @@ tags:
 ![](/assets/images/2007/12/02006420122971.gif)
 [Google](http://google.cn)中国首页上的logo已正式由[Google](http://google.cn)中国变为了
 [Google](http://google.cn)谷歌,[Google](http://google.cn)终于力排众议启用了谷歌这个名称.
-
----
-
-

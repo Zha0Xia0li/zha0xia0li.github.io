@@ -23,7 +23,3 @@ chmod 0600 /var/swapfile
  echo "/var/swapfile swap swap defaults 0 0" >> /etc/fstab
 搞定，去后台看看，是不是已经变成600多M了？
 ![](/assets/images/2018/10/swap.png)
-
----
-
-

@@ -13,7 +13,3 @@ simply right-click the NetworkManager icon (top right of the desktop in the noti
 75、Do some desktop publishing（排版与画图）
 use Synaptic to search for and install the Scribus ，inkscape ，fontforge package。
 (用新立得安装Scribus（排版软件） ，inkscape（画图软件） ，fontforge（字体设计）。)
-
----
-
-

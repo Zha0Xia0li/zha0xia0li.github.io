@@ -4,7 +4,8 @@ date: '2008-06-16 00:00:00'
 slug: wo-de-firefox-kuo-zhan
 categories:
 - 网络
-tags: []
+tags:
+- 软件
 ---
 明天就是firefox3.0正式版的下载日了，祝愿它能打破下载记录。明天下班后一定第一时间回来下载。
 
@@ -13,7 +14,3 @@ tags: []
  ![](/assets/images/2008/06/xn-eqrzjq80c.jpg)
 
  我的firefox扩展：本着够用，启动快的原则，我只装了三个插件，[delicious bookmarks](https://addons.mozilla.org/zh-CN/firefox/addon/3615)（随时收藏喜欢的文章到美味书签），[foxmarks bookmark Synchronizer](https://addons.mozilla.org/zh-CN/firefox/addon/2410)（随时同步我饿收藏夹到foxmarks），[quickdrag](https://addons.mozilla.org/zh-CN/firefox/addon/6912)（实现超级拖放功能）。想不通的是，我为什么会喜欢用firefox，其实国内的遨游，theworld也不错。
-
----
-
-

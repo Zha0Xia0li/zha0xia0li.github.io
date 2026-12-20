@@ -44,7 +44,3 @@ PowerShadow目前免费发放给中国用户使用, 注册信息:
 用户名: PowerShadow序列号: VVR29E-R4WCK2-K4T111-V1YHTP-4JYJDD
 
 访问：[PowerShadow](http://www.powershadow.com/)
-
----
-
-

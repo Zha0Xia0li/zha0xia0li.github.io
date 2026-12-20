@@ -11,7 +11,3 @@ tags:
 和别人学，也要有点创意啊！
 [](http://www.google.com/logos/dragon05.gif) ![](/assets/images/2007/12/12.gif)![](/assets/images/2007/12/23.gif)[](http://www.baidu.com/img/slogo_06duanwu.gif)
 虽然我搜索的时候用“百度”！
-
----
-
-

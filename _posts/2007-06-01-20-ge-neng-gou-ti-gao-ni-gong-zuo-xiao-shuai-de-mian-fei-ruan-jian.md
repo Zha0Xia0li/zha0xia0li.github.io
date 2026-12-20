@@ -39,7 +39,3 @@ Launchy 是最好的免费软件之一，它能通过设置的快捷键快速的
  可以优化你的 gmail ，增添 gmail 的工作效率，详细说明在我以前的文章中有说过： [一个完善你 GMAIL 的工具——Better Gmail](http://zsk.akaka.com.cn/2007/04/better-gmail-for-yours/) 。 18. [FileZilla](http://filezilla.sourceforge.net/) FileZilla 是一个快速而可靠的 FTP 客户端软件，它有非常多有用的特性， 这是我到现在为止发现的最好的 FTP 客户端软件。 19. [RoboForm](http://www.roboform.com/) RoboForm 能为您浏览网站提供方便， 它具有一流的密码管理和浏览速度，让你比之前更加快速的浏览网页。
 
 20. [Google Calendar](http://www.google.com/calendar/) 你可以使用它来组织你的日常活动。它可以设置自动事件提醒，补充重要事件，利用内置的搜索工具可以追踪你所有的活动。
-
----
-
-

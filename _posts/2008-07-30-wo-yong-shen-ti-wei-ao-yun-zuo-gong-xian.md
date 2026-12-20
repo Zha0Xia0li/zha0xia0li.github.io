@@ -19,7 +19,3 @@ tags:
         方法：个人报名的选手必须本人凭身份证和报名确认函领取套装；团体报名的选手必须由在线报名的领队持本人身份证、报名确认函以及所有团体成员的身体证前往领取跑步装备。
 
  详情在[http://www.nike.com.cn/humanrace/index.html](http://www.nike.com.cn/humanrace/index.html) ，这个俺也打算去，俺也是个高尚的人，谁叫俺是党员家属呢。
-
----
-
-

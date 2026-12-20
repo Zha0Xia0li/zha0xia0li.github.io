@@ -19,7 +19,3 @@ To vote, click on [this link](http://www.webware.com/html/ww/100/2008/publish.ht
 note Your vote for WordPress covers WordPress.com and the open source project known as WordPress.
 
 Let’s see if the community can help WordPress win their respective category two times in a row.
-
----
-
-

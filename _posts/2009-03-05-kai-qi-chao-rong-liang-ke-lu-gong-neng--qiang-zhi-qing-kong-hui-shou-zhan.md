@@ -14,7 +14,3 @@ To enable overburn for Nautilus’ CD/DVD Creator (Places ! CD/DVD Creator), ent
 open a terminal window and type the following command,
 （在终端输入：）
 sudo rm -rf ~/.local/share/Trash/{files,info}/
-
----
-
-

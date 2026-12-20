@@ -16,7 +16,3 @@ $ sudo apt-get install libgif4 libungif4g
 $ sudo dpkg -i ~/Desktop/odf-converter-integrator-chocolate_0.1.4-1.  ֓
 i386.deb
 （在安装时注意版本号和你下载的一致）
-
----
-
-

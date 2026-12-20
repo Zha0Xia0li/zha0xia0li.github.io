@@ -16,7 +16,3 @@ tags:
 访问：[传美临时论坛](http://cmsky.5d6d.com/forumdisplay.php?fid=2&sid=QpiFIB)
 
 今天的天气好热，确实好热。一个人在家里吹两个风扇，还是觉得很热。
-
----
-
-

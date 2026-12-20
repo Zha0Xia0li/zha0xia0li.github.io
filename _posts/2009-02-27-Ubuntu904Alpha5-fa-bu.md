@@ -11,7 +11,3 @@ Gnome版下载地址：
 [http://cdimage.ubuntu.com/releases/9.04/alpha-5/](http://cdimage.ubuntu.com/releases/9.04/alpha-5/)
 KDE版下载地址：
 [http://cdimage.ubuntu.com/kubuntu/releases/9.04/alpha-5/](http://cdimage.ubuntu.com/kubuntu/releases/9.04/alpha-5/)
-
----
-
-

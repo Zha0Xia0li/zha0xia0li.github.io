@@ -43,7 +43,3 @@ http://wordpress.org/wordpress-2.6-beta3.tar.gz
 测试博客后台的登陆地址为：http://wp26.wpchina.org/wordpress/wp-admin/ 。
 
 在 WordPress 正式发布 2.6 beta3 之前，我们WordPress中文站还依据 WordPress 代码库里的版本，发布过一个 beta3 的测试版，主要用于检测 WordPress 2.6 版本的中文翻译。现在我们再次更新此版本，同时发布单独的中文语言包，仍然希望大家不断对中文版的翻译提出修改意见，来共同打造一个优雅的 WordPress 中文版。
-
----
-
-

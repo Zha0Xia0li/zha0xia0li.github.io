@@ -13,7 +13,3 @@ tags:
 15、Take photos or record videos with your webcam（用摄像头来拍照或录制视频）
 Use Synaptic to search for and install cheese .Once installed you’ll find the program on the Applications ! Graphics menu。
 (用新立得搜索并安装cheese ,安装好后你能在“应用程序-图像-茄子摄像头”里找到。)
-
----
-
-

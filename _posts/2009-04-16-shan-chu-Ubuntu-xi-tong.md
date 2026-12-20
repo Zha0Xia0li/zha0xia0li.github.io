@@ -28,7 +28,3 @@ C:\> exit
 （删除列表中的所有Ubuntu分区）
 6. Right-click the NTFS (Windows) partition and select Resize/Move.Then, in the dialog that appears, click and drag the right-edge of the graphical representation of the partition until it fills the disk. Click the Resize/Move button. Then click the Apply button in the main Gparted window. Note that if you see an error during NTFS resizing, it’s likely you didn’t shutdown Windows properly the lastBtime you used it. Reboot into Windows and run a chkdsk. Then repeat this step.
 7. There’s one last thing to take care of—getting rid of the Windows boot menu we introduced when restoring theWindows boot loader. Using My Computer, browse to the root of C:\ and right-click boot.ini (ensure you have chosen to show invisible files in Tools ! Options). Click Properties and remove the check from the Read Only box. Then open  :\boot.ini in Notepad, and change the timeout=30 line to read timeout=0. Save the file and reboot to test.
-
----
-
-

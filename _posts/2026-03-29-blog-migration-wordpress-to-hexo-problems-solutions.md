@@ -132,6 +132,3 @@ The migration from WordPress to Hexo was successful! Key achievements:
 3. Keep Hexo source files in version control
 4. Add CNAME to source folder, not just public folder
 5. Server-to-GitHub push may need hosts file fixes in China
-
----
-

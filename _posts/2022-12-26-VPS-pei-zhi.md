@@ -18,7 +18,3 @@ sudo ufw allow OpenSSH
 sudo ufw enable
 打开防火墙，随后打开80和443端口：
 sudo ufw allow http
-
----
-
-

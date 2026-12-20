@@ -4,7 +4,8 @@ date: '2018-12-11 00:00:00'
 slug: e-tou-ke-diao-le-kuai-rou
 categories:
 - 杂项
-tags: []
+tags:
+- Life
 ---
 老婆买了新玩具，娘俩high了半天，也许是兴奋过头了吧，小宝贝往爷爷屋子跑的时候不小心绊倒了，额头上磕掉了块肉，跑了两个医院，又缝了两针。
 
@@ -19,7 +20,3 @@ tags: []
 以后千万要小心~
 
 ![](/assets/images/2018/12/afaf-375x500.jpg)
-
----
-
-

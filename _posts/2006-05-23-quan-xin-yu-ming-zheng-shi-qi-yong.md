@@ -18,7 +18,3 @@ tags:
 www.z haox iaol i.name
 
 红色的部分就是了，就是我赵晓利（zhaoxiaoli）名字汉语拼音的首字母zxl。后缀是.name的，不要搞错哦！
-
----
-
-

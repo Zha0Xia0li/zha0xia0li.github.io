@@ -35,7 +35,3 @@ tags:
 　　Google在中国和美国会不一样，而且会越来越不一样。
 
 转自：[cnbeta](http://www.cnbeta.com)
-
----
-
-

@@ -4,7 +4,8 @@ date: '2022-06-02 00:00:00'
 slug: shou-fang-le
 categories:
 - 杂项
-tags: []
+tags:
+- 家庭
 ---
 2022.06.02，喜提二手房。自此以后，这个城市也有一户灯火是为我们而亮。和女儿的户口也已经转了过来。从此就是合肥人了。![](/assets/images/2022/06/img_7961-scaled.jpg)
 
@@ -75,7 +76,3 @@ tags: []
 ![](/assets/images/2022/06/img_8013-scaled.jpg)
 
 ![](/assets/images/2022/06/img_8012-scaled.jpg)
-
----
-
-

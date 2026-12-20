@@ -9,7 +9,7 @@ tags:
 - Google
 - 网站
 ---
-[![](/assets/images/2008/07/wordpress.png)](/uploads/2008/07/wordpress.png)
+[![](/assets/images/2008/07/wordpress.png)](/assets/images/2008/07/wordpress.png)
 
 WordPress 2.6 简体中文语言包及 WordPress 2.6 简体中文版已上传到 Google code 上
 下载地址：[http://code.google.com/p/wpcn/downloads/list](http://code.google.com/p/wpcn/downloads/list)
@@ -21,7 +21,3 @@ Bug提交：[http://code.google.com/p/wpcn/issues/list](http://code.google.com/p
 升级完成。
 
 本站已经成功升级到了2.6.没发现任何问题，放心升级吧！
-
----
-
-

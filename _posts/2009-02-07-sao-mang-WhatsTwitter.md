@@ -15,7 +15,3 @@ Updates are displayed on the user's profile page and delivered to other users wh
 Twitter messages may be [tagged](http://en.wikipedia.org/wiki/Tag_%28metadata%29) using hashtags, a word or phrase prefixed with a #, such as #beer.
 [Chick here to read more...](http://en.wikipedia.org/wiki/Twitter)
 我的是：http://twitter.com/havxi （欢迎Follow Me ！）
-
----
-
-
