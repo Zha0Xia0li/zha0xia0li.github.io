@@ -5,7 +5,6 @@ slug: Ubuntu904-xin-te-xing
 categories:
 - 网络
 tags:
-- jekyll
 - Linux
 ---
 上次我的[Ubuntu已经升级到9.04](http://blog.zhaoxiao.li/2009/03/08/%E5%8D%87%E7%BA%A7ubuntu%E5%88%B0904-alpha5/)，新的版本，带来了很多新特性：

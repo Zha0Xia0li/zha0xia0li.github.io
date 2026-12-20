@@ -5,7 +5,6 @@ slug: zhong-guo-bo-ke-yong-hu-yi-jin-2000-wan
 categories:
 - 杂项
 tags:
-- jekyll
 - 网站
 - 工作
 ---

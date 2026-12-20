@@ -5,7 +5,6 @@ slug: mo-shou-shi-jie-sheng-ji--lou-gu-wang-ling-chang-rou
 categories:
 - 资讯
 tags:
-- Linux
 - 网站
 - 健康
 - 服务器

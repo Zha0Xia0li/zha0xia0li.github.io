@@ -5,7 +5,6 @@ slug: QQforLinux10Preview-geng-xin-wei-106
 categories:
 - 资讯
 tags:
-- Python
 - Linux
 - 软件
 ---

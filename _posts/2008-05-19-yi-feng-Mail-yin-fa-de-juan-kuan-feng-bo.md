@@ -5,7 +5,6 @@ slug: yi-feng-Mail-yin-fa-de-juan-kuan-feng-bo
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 网站
 - 软件

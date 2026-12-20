@@ -5,7 +5,6 @@ slug: ru-he-geng-gai-wordpress-bo-ke-yu-ming
 categories:
 - 网络
 tags:
-- jekyll
 - 工作
 - 网站
 - 数据库

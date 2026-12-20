@@ -5,7 +5,6 @@ slug: Google-shi-sheng-cun
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 网站
 - 电影

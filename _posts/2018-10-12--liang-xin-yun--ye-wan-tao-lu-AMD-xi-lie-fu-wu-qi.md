@@ -5,7 +5,6 @@ slug: -liang-xin-yun--ye-wan-tao-lu-AMD-xi-lie-fu-wu-qi
 categories:
 - 科技
 tags:
-- Linux
 - 服务器
 ---
 腾讯也学坏了，首推了AMD系列服务器，1核1G1M50G，3年最低只要631.8.

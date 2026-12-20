@@ -5,10 +5,8 @@ slug: guan-yu-PJBlog2readme-wen-jian-di-3-dian-de-shuo-ming
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 数据库
-- Linux
 - 软件
 ---
 在 PJBlog2 的readme文件里有这样的说明：

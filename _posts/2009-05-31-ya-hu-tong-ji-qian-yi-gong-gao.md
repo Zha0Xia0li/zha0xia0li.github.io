@@ -5,9 +5,7 @@ slug: ya-hu-tong-ji-qian-yi-gong-gao
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
-- Python
 - 搬家
 ---
 雅虎已没落，大家快逃。还是用回原来的51.la吧，刚刚关了360，这个又来个迁移。突然说不定哪天也关闭了。

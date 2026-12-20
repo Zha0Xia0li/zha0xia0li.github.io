@@ -5,7 +5,6 @@ slug: zhu-wo--sheng-ri--kuai-le-
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Life
 ---

@@ -5,7 +5,6 @@ slug: tou-fa-de-gu-shi
 categories:
 - 生活
 tags:
-- jekyll
 - 工作
 - 网站
 - Life

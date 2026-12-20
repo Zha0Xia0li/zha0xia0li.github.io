@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 网站
-- JavaScript
 ---
 英特尔将在今天正式出货四核心处理器Core 2 Extreme QX6700, 把先前的 "纸面发布" 迅速变为可得见的市面销售. Core 2 Extreme QX6700四核处理器的主频是2.66 GHz, 共拥有8M二级缓存.
 

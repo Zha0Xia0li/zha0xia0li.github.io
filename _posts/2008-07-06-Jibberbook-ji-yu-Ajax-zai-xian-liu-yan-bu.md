@@ -5,7 +5,6 @@ slug: Jibberbook-ji-yu-Ajax-zai-xian-liu-yan-bu
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - JavaScript
 - Linux

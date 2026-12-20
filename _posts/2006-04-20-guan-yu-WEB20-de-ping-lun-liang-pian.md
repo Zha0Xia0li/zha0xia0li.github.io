@@ -5,7 +5,6 @@ slug: guan-yu-WEB20-de-ping-lun-liang-pian
 categories:
 - 杂项
 tags:
-- jekyll
 - 网站
 ---
 用户远比模式更重要

@@ -5,7 +5,6 @@ slug: xin-jian-bo-ke-quan--huan-ying-jia-ru
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 一直觉得需要个博客圈，也觉得yo2的圈子不错，很有方向性。不过既然已经有了自己的独立博客，就没必要在去那里写博了。[麦田的守望者](http://www.2000xg.com/) 建立了一个圈子，利用的是FeedSky刚刚发布的博客圈活动.

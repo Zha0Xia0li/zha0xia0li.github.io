@@ -7,7 +7,6 @@ categories:
 tags:
 - 工作
 - 网站
-- Python
 - 软件
 - 开源
 ---

@@ -5,7 +5,6 @@ slug: yi-ju-guo-wai-le
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 - 域名
 - 搬家

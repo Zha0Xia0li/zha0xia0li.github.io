@@ -5,10 +5,8 @@ slug: WordPress26beta3-zhong-ying-wen-ban-fa-bu
 categories:
 - 转载
 tags:
-- jekyll
 - Google
 - 网站
-- Python
 ---
 今天，WordPress 开发团队发布了 WordPress 2.6 beta3 版本，这也是公开发布的 WordPress 2.6 的第三个测试版。在此之前，WordPress 将 2.6 正式版的发布日期向后延迟了一周，正式版本将于 7 月14日左右发布。根据 WordPress 2.6 beta3 版本，我们 WordPress中文站 制作了相应的中文版本，供对新版感兴趣的中文用户抢鲜试用。
 

@@ -5,7 +5,7 @@ slug: zai-zhong-duan-zhong-cha-kan-zhao-pian-de-EXIF-xin-xi
 categories:
 - 网络
 tags:
-- Git
+- Linux
 ---
 12、View all of a digital photo’s technical information（在终端中察看照片的EXIF信息）
 use Synaptic to install the exif package. Then, to view the EXIF information, simply type exif photo.jpg, replacing photo.jpg with the name of the file.

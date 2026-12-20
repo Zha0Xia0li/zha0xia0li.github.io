@@ -5,7 +5,6 @@ slug: sheng-ri-kuai-le-WordPress-wu-sui-lou-
 categories:
 - 生活
 tags:
-- jekyll
 - 软件
 ---
 [![](/assets/images/2008/05/wordpress.jpg)](/assets/images/2008/05/wordpress.jpg)

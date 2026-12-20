@@ -5,7 +5,6 @@ slug: WordPress-cha-jian-shou-ji
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - Life

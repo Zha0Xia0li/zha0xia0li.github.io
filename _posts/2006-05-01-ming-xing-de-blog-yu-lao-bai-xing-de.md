@@ -5,7 +5,6 @@ slug: ming-xing-de-blog-yu-lao-bai-xing-de
 categories:
 - 网络
 tags:
-- jekyll
 - 阅读
 ---
 每天都关注这我的blog的访问量，今天无意中逛到了[徐静蕾](http://blog.sina.com.cn/m/xujinglei)的blog，看看人家的访问量，我都数了好半天掰着手指才数出来是几位数的呢，真是叫偶够崇拜的。

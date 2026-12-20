@@ -5,7 +5,6 @@ slug: tu-ran-you-ge-xiang-fa
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - Linux
 - 开源

@@ -5,7 +5,6 @@ slug: ge-ren-bo-ke-yi-jing-si-wang-
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Life
 - 科技

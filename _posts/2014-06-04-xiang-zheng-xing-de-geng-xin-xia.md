@@ -5,7 +5,6 @@ slug: xiang-zheng-xing-de-geng-xin-xia
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Life
 - 域名

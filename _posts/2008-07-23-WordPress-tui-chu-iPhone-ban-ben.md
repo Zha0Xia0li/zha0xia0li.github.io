@@ -5,7 +5,6 @@ slug: WordPress-tui-chu-iPhone-ban-ben
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Apple
 - 软件

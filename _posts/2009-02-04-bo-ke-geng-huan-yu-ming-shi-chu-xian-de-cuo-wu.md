@@ -5,7 +5,6 @@ slug: bo-ke-geng-huan-yu-ming-shi-chu-xian-de-cuo-wu
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 域名
 - 数据库

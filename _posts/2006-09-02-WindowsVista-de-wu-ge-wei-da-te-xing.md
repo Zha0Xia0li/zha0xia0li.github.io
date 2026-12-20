@@ -5,7 +5,6 @@ slug: WindowsVista-de-wu-ge-wei-da-te-xing
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 软件
 - Life

@@ -5,7 +5,6 @@ slug: Ubuntu-2-chu-ti-yan
 categories:
 - 科技
 tags:
-- Google
 - Linux
 - 软件
 ---

@@ -5,7 +5,6 @@ slug: qi-qi-ba-ba-de-shi-jnhgtff
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 1.天气真热，新闻里天天发布高温报警预报。没空调的时间，晚上都睡不好觉。

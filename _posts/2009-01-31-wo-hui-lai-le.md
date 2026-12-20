@@ -5,7 +5,6 @@ slug: wo-hui-lai-le
 categories:
 - 杂项
 tags:
-- jekyll
 - 网站
 ---
 回来了，好疲惫。昨天夜里失眠了，又座了6个多小时的车，感觉好累。明天博客继续！

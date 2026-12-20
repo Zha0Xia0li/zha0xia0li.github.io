@@ -5,8 +5,8 @@ slug: Wordpress-de-liu-yan-ben-cha-jian
 categories:
 - 网络
 tags:
-- jekyll
-- Python
+- 软件
+- 网站
 ---
 推荐一个很好用的留言本插件：DMSGuestbook 1.5.0。功能强大，并带有很强的可定制性，不会受到模板的约束。
 

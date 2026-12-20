@@ -5,10 +5,7 @@ slug: xin-qi-wang-zhan--Spotplex
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
-- Python
-- Linux
 - 服务器
 ---
 [Spotplex](http://www.spotplex.com/)是一个新型的博客聚合网站。和其他博客聚合网站不同，通过在你博客中插入一段代码，每次你发表文章并被浏览，Spotplex就会统计文章的浏览次数，Spotplex上面不同tag下文章的排名是按照文章被浏览次数来排名，用户可以很方便的查看不同类别下被浏览次数最多的文章。目前很多博客聚合网站都是通过Digg模式来对各类聚合文章进行排名， Spotplex可以说提供了一种不同的思路.

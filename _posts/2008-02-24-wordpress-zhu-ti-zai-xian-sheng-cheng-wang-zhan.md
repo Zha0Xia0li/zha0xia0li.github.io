@@ -5,9 +5,7 @@ slug: wordpress-zhu-ti-zai-xian-sheng-cheng-wang-zhan
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
-- Python
 - JavaScript
 - 开源
 ---

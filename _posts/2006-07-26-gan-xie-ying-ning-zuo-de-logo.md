@@ -5,7 +5,7 @@ slug: gan-xie-ying-ning-zuo-de-logo
 categories:
 - 网络
 tags:
-- jekyll
+- Life
 ---
 今天登陆BLOG时,看到英宁的留言,为我做了LOGO .十分感谢哦!
 

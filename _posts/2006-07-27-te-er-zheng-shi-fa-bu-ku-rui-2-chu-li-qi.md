@@ -5,7 +5,6 @@ slug: te-er-zheng-shi-fa-bu-ku-rui-2-chu-li-qi
 categories:
 - 资讯
 tags:
-- Linux
 - 服务器
 - 软件
 ---

@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 微博
-- jekyll
 - Google
 ---
 前几天我[收到了Google Wave邀请](http://blog.zhaoxiao.li/archives/3695.html)，而且同一个邮箱一口气收到了5个邀请，这里说下我索取Google Wave的方法，是我突然想到的。

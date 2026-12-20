@@ -5,8 +5,6 @@ slug: mian-fei-de-wu-can---50M-mian-fei-kong-jian
 categories:
 - 网络
 tags:
-- Linux
-- jekyll
 - 数据库
 - 服务器
 ---

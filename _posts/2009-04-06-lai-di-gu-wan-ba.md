@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 微博
-- jekyll
 - 网站
 - 科技
 ---

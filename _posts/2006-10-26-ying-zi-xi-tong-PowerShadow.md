@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 科技
-- Python
 - 软件
 ---
 ![](/assets/images/2007/12/q20061026213335.jpg)

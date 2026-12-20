@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 数据库
-- Linux
 - 搬家
 - 服务器
 - Google

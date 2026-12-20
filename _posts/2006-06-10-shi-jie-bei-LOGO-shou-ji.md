@@ -5,7 +5,7 @@ slug: shi-jie-bei-LOGO-shou-ji
 categories:
 - 杂项
 tags:
-- Google
+- Life
 ---
 各个搜索引擎的LOGO
 ![](/assets/images/2007/12/13.gif)![](/assets/images/2007/12/24.gif)![](/assets/images/2007/12/32.gif)

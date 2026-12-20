@@ -5,7 +5,6 @@ slug: 100-mei-yuan-bi-ji-ben-de-pei-zhi
 categories:
 - 科技
 tags:
-- Python
 - Linux
 - 软件
 - 科技

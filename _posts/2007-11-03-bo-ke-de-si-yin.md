@@ -5,11 +5,9 @@ slug: bo-ke-de-si-yin
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 网站
 - Life
-- Google
 ---
 有的时候，我们确实没什么东西可写；
 有的时候，我们积累了很多碎片，但是都不能写一篇完整的文章；

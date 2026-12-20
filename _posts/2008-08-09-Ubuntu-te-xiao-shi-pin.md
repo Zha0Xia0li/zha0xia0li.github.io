@@ -5,7 +5,6 @@ slug: Ubuntu-te-xiao-shi-pin
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Linux
 ---

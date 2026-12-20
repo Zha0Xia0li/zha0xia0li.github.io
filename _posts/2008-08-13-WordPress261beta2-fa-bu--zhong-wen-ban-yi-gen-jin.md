@@ -5,7 +5,6 @@ slug: WordPress261beta2-fa-bu--zhong-wen-ban-yi-gen-jin
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 服务器
 ---

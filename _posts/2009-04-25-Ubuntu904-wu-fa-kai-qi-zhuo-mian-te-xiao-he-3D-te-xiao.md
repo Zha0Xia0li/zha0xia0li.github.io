@@ -5,7 +5,6 @@ slug: Ubuntu904-wu-fa-kai-qi-zhuo-mian-te-xiao-he-3D-te-xiao
 categories:
 - 科技
 tags:
-- jekyll
 - Linux
 - 服务器
 - 科技

@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 网站
-- Linux
 - 域名
 - 服务器
 - 科技

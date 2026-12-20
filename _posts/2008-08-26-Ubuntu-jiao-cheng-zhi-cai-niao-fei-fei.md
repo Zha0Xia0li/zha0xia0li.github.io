@@ -5,7 +5,6 @@ slug: Ubuntu-jiao-cheng-zhi-cai-niao-fei-fei
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - Python
 - Linux

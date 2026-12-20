@@ -5,11 +5,8 @@ slug: WordPress
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
-- Python
 - 数据库
-- Linux
 ---
 新地盘（纯属自娱自乐的）
 

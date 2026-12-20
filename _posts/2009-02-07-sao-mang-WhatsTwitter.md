@@ -6,7 +6,6 @@ categories:
 - 转载
 tags:
 - 微博
-- jekyll
 - 网站
 - 软件
 ---

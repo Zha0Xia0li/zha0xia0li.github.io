@@ -6,9 +6,7 @@ categories:
 - 科技
 tags:
 - Apple
-- jekyll
 - 网站
-- Python
 ---
 ![](/assets/images/2007/12/20071025_488abf9f3e73b2947891s8xxvot28xdj.gif)
 阿里妈妈联合 WordPress 中文论坛（[wordpress.org.cn](http://wordpress.org.cn/forums/)）正式推出了[阿里妈妈 WordPress 插件大赛](http://wordpress.org.cn/forums/thread-6560-1-1.html)。比赛期间，阿里妈妈会公开标准的阿里妈妈 API 接口，各位 WordPress 插件编写者可以根据 API 接口编写基于阿里妈妈广告平台的 WordPress 插件。比赛结束后获得第一名的选手将获得 iPhone 4G 版一个。

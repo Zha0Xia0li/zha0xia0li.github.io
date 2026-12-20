@@ -5,7 +5,6 @@ slug: 1000du-qian-du--nan-bei-hu-tong
 categories:
 - 资讯
 tags:
-- Linux
 - 网站
 - 服务器
 - 软件

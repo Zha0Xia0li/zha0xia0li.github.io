@@ -5,7 +5,6 @@ slug: e-gao---xiong-mao-shao-xiang
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - 搬家

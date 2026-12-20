@@ -5,7 +5,7 @@ slug: PJblog-pi-fu-zhi-zuo-jing-li
 categories:
 - 网络
 tags:
-- jekyll
+- 网站
 ---
 以前用[MSN Space](http://spaces.msn.com)的时候就只能用官方的皮肤，现在好不容易搭建了自己的blog，就想自己搞一套皮肤。谁也不给谁下载，只有我自己专用（这人怎么这样，嘻嘻！）
 

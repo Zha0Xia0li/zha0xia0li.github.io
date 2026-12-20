@@ -5,7 +5,6 @@ slug: YesIamVeryFrustrated
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 服务器
 ---

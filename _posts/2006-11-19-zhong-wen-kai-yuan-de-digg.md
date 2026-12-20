@@ -5,7 +5,6 @@ slug: zhong-wen-kai-yuan-de-digg
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 数据库
 - 开源

@@ -5,7 +5,6 @@ slug: ni-de-bo-ke-wei-shui-er-xie
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - Linux
 - Life

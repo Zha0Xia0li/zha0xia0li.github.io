@@ -9,7 +9,6 @@ tags:
 - 数据库
 - 软件
 - gotosocial
-- Apple
 ---
 在gotosocial目录下执行
 1. 创建第一个用户的账号（替换some__username为你想要的用户名，someone@example.com为你的邮箱（用于登录，不一定要真实的）， 'some_very_good_password'为'你的密码'（具体原理参考go-password-validator）

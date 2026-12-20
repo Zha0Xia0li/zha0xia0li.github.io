@@ -5,7 +5,8 @@ slug: ban-wa-gong-zeng-jia-Swap-fen-qu
 categories:
 - 网络
 tags:
-- jekyll
+- Linux
+- 服务器
 ---
 29.99年付套餐Swap分区只有130多M， 搭建了wordpress，在搬瓦工kiwivm处查看，经常彪红。
 搬瓦工的Swap分区是可以自己调整的，步骤如下：

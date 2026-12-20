@@ -5,7 +5,6 @@ slug: you-shi-yi-nian-wu-yue-chu-er
 categories:
 - 网络
 tags:
-- jekyll
 - 家庭
 ---
 ![](/assets/images/2007/12/s200612272210222.jpg)

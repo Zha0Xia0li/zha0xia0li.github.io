@@ -5,7 +5,6 @@ slug: pan-dian-2006IT-shi-da-zheng-yi-hua-ti
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - 软件
 - Life

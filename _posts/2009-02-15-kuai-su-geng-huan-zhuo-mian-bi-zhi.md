@@ -5,9 +5,7 @@ slug: kuai-su-geng-huan-zhuo-mian-bi-zhi
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
-- Python
 - Linux
 - 软件
 ---

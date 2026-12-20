@@ -5,7 +5,6 @@ slug: guan-yu-iPhoneGirl-de-gong-zi-wen-ti
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - Life
 - 健康

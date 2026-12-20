@@ -5,8 +5,6 @@ slug: wo-bu-zai-neng-zhe-yang-xia-qu-le
 categories:
 - 网络
 tags:
-- 加密货币
-- jekyll
 - 域名
 ---
 我要烦躁死了，我要累死了。真是郁闷，我要受不了我了。唉……

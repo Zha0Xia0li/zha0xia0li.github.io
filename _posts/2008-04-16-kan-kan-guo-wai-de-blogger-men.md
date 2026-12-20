@@ -5,7 +5,7 @@ slug: kan-kan-guo-wai-de-blogger-men
 categories:
 - 杂项
 tags:
-- jekyll
+- 网站
 ---
 看图说话.
 [![](/assets/images/2008/04/7k1mgno5.jpg)](/assets/images/2008/04/7k1mgno5.jpg)

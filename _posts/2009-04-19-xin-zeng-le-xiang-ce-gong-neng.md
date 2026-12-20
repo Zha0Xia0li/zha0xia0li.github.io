@@ -5,7 +5,6 @@ slug: xin-zeng-le-xiang-ce-gong-neng
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 为博客增加了个相册，展示些图片，效果非常酷。用imagevue搭建。具体可看[这里](http://blog.zhaoxiao.li/gallery/)，效果看起来非常酷。这样也就不用再期待FPV了。

@@ -5,9 +5,7 @@ slug: zai-xian-sheng-cheng-tu-pian-de-wang-zhi-da-quan
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
-- Python
 - 软件
 - 域名
 ---

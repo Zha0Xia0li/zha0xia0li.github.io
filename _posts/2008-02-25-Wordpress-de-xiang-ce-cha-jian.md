@@ -5,8 +5,6 @@ slug: Wordpress-de-xiang-ce-cha-jian
 categories:
 - 网络
 tags:
-- jekyll
-- Python
 - JavaScript
 ---
 推荐Wordpress相册插件，[NextGEN Gallery 0.83 ](http://alexrabe.boelinger.com/?page_id=80)，官方出了[中文语言包](http://alexrabe.boelinger.com/wp-content/download/lang/nggallery-zh_CN.zip)，这个插件具有如下功能：

@@ -5,7 +5,6 @@ slug: ge-xing-yu-ming-chu-shou
 categories:
 - 网络
 tags:
-- jekyll
 - 域名
 ---
 [![](/assets/images/2018/11/timg-450x247.jpg)](http://blog.zhaoxiao.li)

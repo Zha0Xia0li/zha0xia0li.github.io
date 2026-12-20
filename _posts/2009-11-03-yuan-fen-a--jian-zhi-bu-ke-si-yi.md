@@ -5,7 +5,6 @@ slug: yuan-fen-a--jian-zhi-bu-ke-si-yi
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 ---
 有多神奇的事，简直不可思议。这就是传说中的缘分？要是你是女的，我一定会追你。遗憾的是我们都不是guy。

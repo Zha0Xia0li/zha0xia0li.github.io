@@ -5,7 +5,6 @@ slug: WordPress271-fa-bu
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 WordPress2.7.1已经发布可用，进入博客后台会有更新提示。

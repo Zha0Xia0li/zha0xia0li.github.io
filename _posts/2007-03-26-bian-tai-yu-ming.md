@@ -5,10 +5,8 @@ slug: bian-tai-yu-ming
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 域名
-- 加密货币
 - Google
 ---
 [http://www.baiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiidu.cn](http://www.baiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiiidu.cn/)

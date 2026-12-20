@@ -9,7 +9,6 @@ tags:
 - 软件
 - Life
 - 科技
-- Google
 ---
 ![](/assets/images/2007/12/52007131212647.jpg)
 

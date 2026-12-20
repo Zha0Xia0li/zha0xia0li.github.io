@@ -5,7 +5,7 @@ slug: liang-kuan-hei-se-zhuo-mian-zhu-ti
 categories:
 - 科技
 tags:
-- jekyll
+- Life
 ---
 Royale Noir-黑色版Royale桌面主题
 

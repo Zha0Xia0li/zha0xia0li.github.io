@@ -5,7 +5,6 @@ slug: mei-miao-xin-zeng-14-ge-bo-ke
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Life
 - 软件

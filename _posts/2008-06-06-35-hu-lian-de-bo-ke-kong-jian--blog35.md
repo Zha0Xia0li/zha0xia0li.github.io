@@ -5,7 +5,6 @@ slug: 35-hu-lian-de-bo-ke-kong-jian--blog35
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 - 域名
 - 软件

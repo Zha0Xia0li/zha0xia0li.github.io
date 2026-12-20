@@ -5,7 +5,6 @@ slug: guang-dong-sheng-yi-jing-guan-bi-suo-you-mei-you-bei-an-de-BBS
 categories:
 - 资讯
 tags:
-- Linux
 - 网站
 - 域名
 - 服务器

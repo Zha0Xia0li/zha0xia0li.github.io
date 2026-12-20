@@ -5,9 +5,7 @@ slug: jin-tian-ni-ban-le-mei-
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
-- Linux
 - 域名
 - 服务器
 ---

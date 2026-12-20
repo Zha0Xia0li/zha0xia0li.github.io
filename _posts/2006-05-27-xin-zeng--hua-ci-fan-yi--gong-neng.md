@@ -5,7 +5,7 @@ slug: xin-zeng--hua-ci-fan-yi--gong-neng
 categories:
 - 转载
 tags:
-- jekyll
+- Life
 ---
 在[天下·楼上楼](http://www.vvci.cn/blog/)那里看到了这个功能，觉得很不错，就搬了过来。
 ![](/assets/images/2007/12/d200652795948.jpg)

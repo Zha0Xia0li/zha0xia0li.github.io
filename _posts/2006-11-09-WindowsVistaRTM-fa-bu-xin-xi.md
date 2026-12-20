@@ -6,7 +6,6 @@ categories:
 - 转载
 tags:
 - 科技
-- Git
 - 服务器
 ---
 过漫长的等待，美国太平洋标准时间：周三，2006年11月8日上午11:00，微软宣布Windows Vista 已经RTM，终结了Windows开发史上最长的开发周期。

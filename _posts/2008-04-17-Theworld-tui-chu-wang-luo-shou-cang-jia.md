@@ -5,7 +5,6 @@ slug: Theworld-tui-chu-wang-luo-shou-cang-jia
 categories:
 - 网络
 tags:
-- Linux
 - 服务器
 ---
 [![](/assets/images/2008/04/uihjkbnmb.jpg)](/assets/images/2008/04/uihjkbnmb.jpg)

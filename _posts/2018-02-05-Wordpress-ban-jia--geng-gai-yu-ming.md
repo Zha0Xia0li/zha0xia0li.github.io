@@ -5,7 +5,6 @@ slug: Wordpress-ban-jia--geng-gai-yu-ming
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 域名
 - 搬家

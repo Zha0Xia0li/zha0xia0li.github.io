@@ -5,7 +5,6 @@ slug: WordPress-zhu-ti-tui-jian--StudioPress
 categories:
 - 转载
 tags:
-- jekyll
 - Google
 ---
 推荐一款WP主题：[StudioPres](http://http://www.dailyblogtips.com/wordpress-themes/)，并 送上本人辛苦修改的汉化版。

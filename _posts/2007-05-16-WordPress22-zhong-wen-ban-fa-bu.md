@@ -5,10 +5,8 @@ slug: WordPress22-zhong-wen-ban-fa-bu
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
-- Python
 - JavaScript
 ---
 WordPress 2.2 中文版本提供下载了！此版本包括了不少新功能，特别是 Widgets 整合，另外还修正了超过 200 个 Bug。此版本以著名的萨克斯管演奏家 Stan Getz 命名。

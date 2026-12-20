@@ -5,7 +5,6 @@ slug: geng-huan-xin-yu-ming-de-yong-jiu-lian-jie
 categories:
 - 网络
 tags:
-- jekyll
 - 域名
 ---
 本博旧域名使用的永久链接格式是：/archives/%post_id%.html ，更换新域名后把链接更改为： /%year%/%monthnum%/%day%/%postname%/ ，因为前面进行了域名重定向操作，永久链接的格式要保持一致才能避免404。

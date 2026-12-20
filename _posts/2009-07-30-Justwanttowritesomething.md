@@ -5,7 +5,6 @@ slug: Justwanttowritesomething
 categories:
 - 科技
 tags:
-- 加密货币
 - 工作
 - 科技
 - Life

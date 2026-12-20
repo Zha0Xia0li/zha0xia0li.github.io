@@ -5,10 +5,8 @@ slug: PJBlog2-jian-zhan-gong-lve--zhuan-zai-
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 网站
-- Python
 - JavaScript
 ---
 PJBlog是目前我所试用过的最强大最好用的博客程序之一，但任何一个程序都不是为你定身打造的，就比如Windows，安装完之后你还要做很多很多的配置工作，PJBlog也一样。本文所列内容为本人建站过程中亲自碰到的问题或其他fans问的比较多的，那些点几下鼠标就能找到的设置就不提了。

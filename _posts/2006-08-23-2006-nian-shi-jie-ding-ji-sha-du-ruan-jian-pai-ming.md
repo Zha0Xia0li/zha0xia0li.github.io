@@ -6,10 +6,8 @@ categories:
 - 转载
 tags:
 - 网站
-- Python
 - 数据库
 - Linux
-- 疫情
 ---
 2006年世界顶级杀毒软件排名
 金奖： BitDefender

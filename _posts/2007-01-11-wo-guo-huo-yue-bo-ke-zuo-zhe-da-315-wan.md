@@ -5,7 +5,6 @@ slug: wo-guo-huo-yue-bo-ke-zuo-zhe-da-315-wan
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 - Life
 - 软件

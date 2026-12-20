@@ -5,8 +5,6 @@ slug: 20-ge-wordpress-zhu-ti-shou-ji-wang-zhan
 categories:
 - 转载
 tags:
-- 加密货币
-- jekyll
 - 网站
 ---
 文章来源：[www.waacoo.com](http://www.waacoo.com)

@@ -5,7 +5,6 @@ slug: Google-de-kuo-zhang-shi
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
 - 软件

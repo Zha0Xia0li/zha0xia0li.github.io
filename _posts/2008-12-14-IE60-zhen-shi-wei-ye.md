@@ -5,7 +5,6 @@ slug: IE60-zhen-shi-wei-ye
 categories:
 - 杂项
 tags:
-- jekyll
 - 网站
 ---
 ![](/assets/images/2008/12/e697a0e6a087e9a2981.png)

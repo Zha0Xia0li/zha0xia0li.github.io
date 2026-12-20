@@ -6,7 +6,6 @@ categories:
 - 网络
 tags:
 - gotosocial
-- JavaScript
 - 数据库
 ---
 mastodon最新版node已经要求14+了，上次升级就直接忽略了，这次索性折腾下。

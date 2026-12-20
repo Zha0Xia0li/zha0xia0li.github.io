@@ -5,7 +5,6 @@ slug: an-zhuang-KDE-zhuo-mian-huan-jing
 categories:
 - 网络
 tags:
-- Google
 - Linux
 - 软件
 ---

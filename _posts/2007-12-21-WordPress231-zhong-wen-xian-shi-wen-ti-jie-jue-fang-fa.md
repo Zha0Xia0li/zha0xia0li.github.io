@@ -5,7 +5,6 @@ slug: WordPress231-zhong-wen-xian-shi-wen-ti-jie-jue-fang-fa
 categories:
 - 转载
 tags:
-- jekyll
 - Linux
 ---
 把wp-includes/gettext.php 106行开始的

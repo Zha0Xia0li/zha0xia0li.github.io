@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - Google
-- Python
 - Linux
 - 软件
 ---

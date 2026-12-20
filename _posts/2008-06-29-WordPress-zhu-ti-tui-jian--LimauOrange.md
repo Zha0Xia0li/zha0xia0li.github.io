@@ -5,8 +5,7 @@ slug: WordPress-zhu-ti-tui-jian--LimauOrange
 categories:
 - 网络
 tags:
-- jekyll
-- Python
+- 网站
 ---
 一款简单大气又不缺乏漂亮的主题-来自[Bob](http://www.blogohblog.com/)的Limau Orange。白色与桔黄色的完美搭配。三栏，widgets支持。[点击这里预览](http://farm4.static.flickr.com/3160/2621097212_3a6edb3da1_b.jpg)。
 

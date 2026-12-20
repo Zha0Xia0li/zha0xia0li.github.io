@@ -6,7 +6,6 @@ categories:
 - 生活
 tags:
 - 美食
-- JavaScript
 - 旅行
 ---
 这算是我加入 LCFC 以来，第一次以跟随team 集体出游。

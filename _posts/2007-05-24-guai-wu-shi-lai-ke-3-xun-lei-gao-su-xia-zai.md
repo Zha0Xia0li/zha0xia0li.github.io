@@ -6,7 +6,6 @@ categories:
 - 转载
 tags:
 - 工作
-- Linux
 - 软件
 - Life
 - 电影

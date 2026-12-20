@@ -5,8 +5,6 @@ slug: IE-fen-sui-ji-hua-
 categories:
 - 资讯
 tags:
-- jekyll
-- Python
 - JavaScript
 ---
 ![](/assets/images/2007/12/4144.jpg)

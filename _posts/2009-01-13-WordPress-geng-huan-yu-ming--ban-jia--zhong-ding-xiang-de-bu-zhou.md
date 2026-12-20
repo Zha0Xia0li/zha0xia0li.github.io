@@ -5,7 +5,6 @@ slug: WordPress-geng-huan-yu-ming--ban-jia--zhong-ding-xiang-de-bu-zhou
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - 数据库
 - 域名

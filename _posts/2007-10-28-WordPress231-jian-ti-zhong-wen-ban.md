@@ -5,9 +5,7 @@ slug: WordPress231-jian-ti-zhong-wen-ban
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
-- Linux
 - 服务器
 - Google
 ---

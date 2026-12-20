@@ -5,7 +5,6 @@ slug: MSNSpace-jiang-you-zhong-da-geng-xin
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 ---
 微软计划再今年夏天重新推出 MSN Spaces 个人Blog服务－－以 Windows Live 为名. 即将推出

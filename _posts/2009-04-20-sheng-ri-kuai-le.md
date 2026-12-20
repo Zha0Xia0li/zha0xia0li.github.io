@@ -5,7 +5,6 @@ slug: sheng-ri-kuai-le
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Linux
 - 开源

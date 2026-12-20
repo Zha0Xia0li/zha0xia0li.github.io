@@ -5,7 +5,6 @@ slug: WordPress262-jian-ti-zhong-wen-ban-fa-bu
 categories:
 - 科技
 tags:
-- jekyll
 - Google
 - 网站
 ---

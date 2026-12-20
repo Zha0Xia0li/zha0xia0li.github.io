@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 科技
-- jekyll
 - Life
 ---
 以前在电脑面前连续坐24个小时也不会感觉的疲倦.

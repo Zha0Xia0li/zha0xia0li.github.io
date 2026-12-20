@@ -6,9 +6,7 @@ categories:
 - 转载
 tags:
 - 科技
-- Google
 - 微信
-- JavaScript
 ---
 偶然发现于别人分享，如果有能力，请至[官网](https://themebetter.com)支持正版。
 

@@ -5,7 +5,6 @@ slug: huo-zhao-hao-zhe-teng
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 开源
 - 域名

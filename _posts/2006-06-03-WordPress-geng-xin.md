@@ -5,7 +5,6 @@ slug: WordPress-geng-xin
 categories:
 - 网络
 tags:
-- jekyll
 - 数据库
 ---
 昨天WP 2.03放出，官方推荐升级。

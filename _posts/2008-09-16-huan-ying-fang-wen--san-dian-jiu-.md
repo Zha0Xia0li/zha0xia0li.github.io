@@ -5,7 +5,6 @@ slug: huan-ying-fang-wen--san-dian-jiu-
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 数据库
 - Linux

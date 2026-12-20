@@ -6,8 +6,6 @@ categories:
 - 科技
 tags:
 - 网站
-- JavaScript
-- Linux
 - 域名
 - 服务器
 ---

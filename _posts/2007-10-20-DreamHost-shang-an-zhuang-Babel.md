@@ -7,7 +7,6 @@ categories:
 tags:
 - 网站
 - 数据库
-- Linux
 - 域名
 - 服务器
 ---

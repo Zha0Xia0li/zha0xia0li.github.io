@@ -5,7 +5,6 @@ slug: WordPress232Final
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 软件
 ---

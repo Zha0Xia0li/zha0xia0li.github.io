@@ -5,7 +5,6 @@ slug: zhuan-dao-WordPress-lai-ba
 categories:
 - 网络
 tags:
-- jekyll
 - Google
 ---
 其它程序转换到 WordPress 的方法不完全汇总 

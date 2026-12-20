@@ -5,9 +5,7 @@ slug: 25-zhong-neng-ma-shang-gai-shan-wang-zhan--ti-gao-liu-lan-liang-de-fang-fa
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
-- Python
 - 软件
 - Google
 ---

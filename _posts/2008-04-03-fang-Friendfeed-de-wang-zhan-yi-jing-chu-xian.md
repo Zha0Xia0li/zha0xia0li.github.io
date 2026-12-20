@@ -5,7 +5,6 @@ slug: fang-Friendfeed-de-wang-zhan-yi-jing-chu-xian
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 软件
 ---

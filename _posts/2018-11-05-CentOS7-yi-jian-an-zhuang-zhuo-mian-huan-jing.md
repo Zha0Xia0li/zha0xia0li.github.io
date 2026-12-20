@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 网站
-- Python
 - Linux
 - 软件
 - 开源

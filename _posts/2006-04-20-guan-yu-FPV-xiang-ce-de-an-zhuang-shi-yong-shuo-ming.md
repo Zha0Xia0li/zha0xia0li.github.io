@@ -5,7 +5,6 @@ slug: guan-yu-FPV-xiang-ce-de-an-zhuang-shi-yong-shuo-ming
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 软件
 ---

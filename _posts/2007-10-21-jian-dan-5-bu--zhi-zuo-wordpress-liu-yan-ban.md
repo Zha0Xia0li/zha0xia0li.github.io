@@ -5,9 +5,7 @@ slug: jian-dan-5-bu--zhi-zuo-wordpress-liu-yan-ban
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
-- Python
 - 服务器
 ---
 做一个wordpress留言板很简单，我们知道一般可以用新建一个主题名字叫“留言板”的页面，让访客以评论留言的方式来实现。但是这种方式建立的留言板，其实是一个一般主题(post)或页面(page)，因此缺乏进一步定制的功能，而且提示文字也全部是“评论”

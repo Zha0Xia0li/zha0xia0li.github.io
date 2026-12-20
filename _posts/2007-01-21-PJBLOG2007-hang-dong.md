@@ -6,7 +6,6 @@ categories:
 - 资讯
 tags:
 - 开源
-- jekyll
 - 网站
 ---
 在CB上看到一篇[摇曳风丹](http://yyld.net/)写的关于PJBLOG的文章。

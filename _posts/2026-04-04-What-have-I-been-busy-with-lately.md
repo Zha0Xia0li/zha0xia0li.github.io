@@ -5,7 +5,6 @@ slug: 2026-04-04-What-have-I-been-busy-with-lately
 categories:
 - 网络
 tags:
-- jekyll
 - 开源
 - 搬家
 - 服务器

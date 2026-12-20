@@ -5,8 +5,7 @@ slug: PJBlog-de-yun-luo
 categories:
 - 网络
 tags:
-- jekyll
-- Python
+- 网站
 ---
 PJBlog 谢谢你，PJBlogger 谢谢你们（puterjam 之言）
 转眼间来深圳快满2年了，依然没有完整推出PJBlog3。

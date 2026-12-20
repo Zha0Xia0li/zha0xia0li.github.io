@@ -5,7 +5,7 @@ slug: WordCamp2008-bei-jing
 categories:
 - 杂项
 tags:
-- wordpress
+- Life
 ---
 这是集体照
 [![](/assets/images/2008/09/img_5618.jpg)](/assets/images/2008/09/img_5618.jpg)

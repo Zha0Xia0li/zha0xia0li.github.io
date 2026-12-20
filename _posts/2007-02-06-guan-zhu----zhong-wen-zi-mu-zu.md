@@ -5,7 +5,6 @@ slug: guan-zhu----zhong-wen-zi-mu-zu
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 网站
 - Linux

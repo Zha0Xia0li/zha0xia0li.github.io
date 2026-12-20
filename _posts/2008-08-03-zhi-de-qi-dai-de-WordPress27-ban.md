@@ -5,7 +5,6 @@ slug: zhi-de-qi-dai-de-WordPress27-ban
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - 软件
 - Google

@@ -5,7 +5,6 @@ slug: WordPress28RC-ji-zhong-wen-bao-fa-bu
 categories:
 - 科技
 tags:
-- jekyll
 - Google
 ---
 伴随着WordPress 2.8 Release Candidate 1的发布，WordPress 2.8已经基本完成了，如果不出意外，这周三，也就是6月10号，WordPress 2.8将正式发布。

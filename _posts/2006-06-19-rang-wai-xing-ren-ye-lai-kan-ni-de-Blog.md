@@ -5,7 +5,6 @@ slug: rang-wai-xing-ren-ye-lai-kan-ni-de-Blog
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 ---
 国外有家叫[Blog in space](http://bloginspace.com/index.php)的网站提供了一个有趣的服务，它能够将你的博客文章转化成微波信号，再经过卫星将博客日志发送到外太空。如果外星人捕捉到这些信息，那么他们便是你的博客读者了。

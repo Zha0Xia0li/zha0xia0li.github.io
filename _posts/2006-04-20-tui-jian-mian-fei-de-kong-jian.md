@@ -5,9 +5,7 @@ slug: tui-jian-mian-fei-de-kong-jian
 categories:
 - 科技
 tags:
-- jekyll
 - 域名
-- Python
 - 服务器
 ---
 [

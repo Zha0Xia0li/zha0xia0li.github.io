@@ -5,7 +5,6 @@ slug: wei-si-chuan-qi-fu--ba-ni-de-Blog-gua-shang-huang-si-dai
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 软件
 ---

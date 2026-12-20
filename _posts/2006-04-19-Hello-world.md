@@ -5,6 +5,6 @@ slug: Hello-world
 categories:
 - 杂项
 tags:
-- jekyll
+- Life
 ---
 Welcome to WordPress. This is your first post. Edit or delete it, then start blogging!

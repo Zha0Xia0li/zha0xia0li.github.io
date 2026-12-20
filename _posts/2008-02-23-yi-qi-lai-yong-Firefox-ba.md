@@ -5,7 +5,7 @@ slug: yi-qi-lai-yong-Firefox-ba
 categories:
 - 网络
 tags:
-- jekyll
+- 软件
 ---
 ![](/assets/images/2008/02/15454design.jpg)
 来自Mozilla blog的消息,FireFox的下载量已经突破[500,000,000](http://www.spreadfirefox.com/500million)次,这是FireFox的又一个里程碑.

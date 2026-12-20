@@ -5,7 +5,6 @@ slug: QQ-kuang-ren-DIY-chuan-mei-lun-tan-xiang-ji-gua-diao--yuan-yin-bu-ming-
 categories:
 - 网络
 tags:
-- Linux
 - 服务器
 ---
 继珊瑚虫之后，QQ狂人DIY版的论坛业已挂掉。官方的说明如下：“因为未知的原因，服务器系统崩溃了，要等到周一才有人去机房修。这2天大家就凑活一下，在临时论坛灌水了，服务器恢复后，临时论坛数据不保留。”在这个多事之秋，这样的事情的确令人感到有些蹊跷。

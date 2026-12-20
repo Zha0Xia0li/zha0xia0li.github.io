@@ -5,7 +5,6 @@ slug: -zhuan-ATM-wei-hu-ren-yuan-jiao-da-jia-zheng-que-shi-yong-yin-hang-ka-he-q
 categories:
 - 资讯
 tags:
-- Linux
 - 工作
 - Life
 - 服务器

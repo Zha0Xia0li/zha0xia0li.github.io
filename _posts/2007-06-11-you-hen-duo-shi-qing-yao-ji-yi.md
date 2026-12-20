@@ -5,7 +5,6 @@ slug: you-hen-duo-shi-qing-yao-ji-yi
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Life
 - 美食

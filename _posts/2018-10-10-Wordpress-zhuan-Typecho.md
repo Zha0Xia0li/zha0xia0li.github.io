@@ -5,7 +5,6 @@ slug: Wordpress-zhuan-Typecho
 categories:
 - 网络
 tags:
-- jekyll
 - 数据库
 ---
 转换堪称完美，具体步骤如下。

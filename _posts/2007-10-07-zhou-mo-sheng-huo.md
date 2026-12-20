@@ -5,7 +5,6 @@ slug: zhou-mo-sheng-huo
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Life
 - 美食

@@ -5,8 +5,6 @@ slug: Ubuntu1804-she-zhi-ji-hua-ren-wu-zi-dong-qing-li-Mastodon-mei-ti-wen-jian
 categories:
 - 转载
 tags:
-- jekyll
-- Python
 - Linux
 - 服务器
 - gotosocial

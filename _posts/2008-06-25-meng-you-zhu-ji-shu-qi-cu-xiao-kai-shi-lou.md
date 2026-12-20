@@ -5,7 +5,6 @@ slug: meng-you-zhu-ji-shu-qi-cu-xiao-kai-shi-lou
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 数据库
 - 服务器

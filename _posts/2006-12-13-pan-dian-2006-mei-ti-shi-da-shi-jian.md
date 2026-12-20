@@ -5,7 +5,6 @@ slug: pan-dian-2006-mei-ti-shi-da-shi-jian
 categories:
 - 资讯
 tags:
-- jekyll
 - 工作
 - 网站
 - 软件

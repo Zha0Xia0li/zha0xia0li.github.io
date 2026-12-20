@@ -5,7 +5,6 @@ slug: CMSWordPressTheme-tui-jian
 categories:
 - 资讯
 tags:
-- jekyll
 - Life
 ---
 1、[The morning after](http://themasterplan.in/themes/the-morning-after/)

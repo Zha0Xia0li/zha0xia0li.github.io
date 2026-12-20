@@ -5,7 +5,6 @@ slug: zhuo-mian-bo-ke-ke-hu-duan
 categories:
 - 网络
 tags:
-- jekyll
 - Google
 - 网站
 - Linux

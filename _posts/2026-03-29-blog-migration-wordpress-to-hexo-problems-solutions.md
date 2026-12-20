@@ -7,7 +7,6 @@ categories:
 tags:
 - jekyll
 - 网站
-- JavaScript
 - 开源
 - 域名
 ---

@@ -5,7 +5,6 @@ slug: ni-suo-shi-yong-de-liu-lan-qi-fan-ying-chu-le-ni-de-ge-xing
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
 - JavaScript

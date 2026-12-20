@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 科技
-- jekyll
 - 网站
 - 软件
 ---

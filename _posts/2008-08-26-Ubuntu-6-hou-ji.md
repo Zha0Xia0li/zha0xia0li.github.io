@@ -6,7 +6,6 @@ categories:
 - 转载
 tags:
 - 科技
-- jekyll
 - Linux
 - 软件
 ---

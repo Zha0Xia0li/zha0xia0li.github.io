@@ -5,9 +5,6 @@ slug: WordPressMU26-zheng-shi-ban-fa-bu
 categories:
 - 科技
 tags:
-- jekyll
-- Python
-- Linux
 - 服务器
 - Google
 ---

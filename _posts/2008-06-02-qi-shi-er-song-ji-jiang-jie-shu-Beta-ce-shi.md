@@ -5,10 +5,7 @@ slug: qi-shi-er-song-ji-jiang-jie-shu-Beta-ce-shi
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
-- Python
-- Linux
 - 域名
 ---
 不错的wordpress BSP,提供类似服务的还有[yo2.cn](http://yo2.cn),服务还不错，可以绑定自己的独立域名（非免费），就是速度慢了些。

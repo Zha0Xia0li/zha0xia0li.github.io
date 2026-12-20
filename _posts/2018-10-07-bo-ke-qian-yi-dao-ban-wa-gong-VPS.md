@@ -5,7 +5,6 @@ slug: bo-ke-qian-yi-dao-ban-wa-gong-VPS
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 数据库
 - Linux

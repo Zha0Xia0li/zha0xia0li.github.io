@@ -5,9 +5,7 @@ slug: Wordpress-jiao-cheng--yi--kong-jian-yu-yu-ming
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
-- Python
 - 数据库
 - Linux
 ---

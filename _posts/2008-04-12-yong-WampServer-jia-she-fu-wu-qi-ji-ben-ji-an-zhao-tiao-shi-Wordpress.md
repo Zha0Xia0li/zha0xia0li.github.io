@@ -5,9 +5,7 @@ slug: yong-WampServer-jia-she-fu-wu-qi-ji-ben-ji-an-zhao-tiao-shi-Wordpress
 categories:
 - 网络
 tags:
-- jekyll
 - 数据库
-- Linux
 - 软件
 - 服务器
 ---

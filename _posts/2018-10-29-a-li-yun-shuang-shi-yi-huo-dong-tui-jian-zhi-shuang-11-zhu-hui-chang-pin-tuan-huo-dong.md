@@ -7,7 +7,6 @@ categories:
 tags:
 - 工作
 - 网站
-- Linux
 - 软件
 - Life
 ---

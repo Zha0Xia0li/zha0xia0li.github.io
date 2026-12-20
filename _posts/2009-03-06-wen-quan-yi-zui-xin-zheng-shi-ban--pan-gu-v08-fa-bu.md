@@ -5,7 +5,6 @@ slug: wen-quan-yi-zui-xin-zheng-shi-ban--pan-gu-v08-fa-bu
 categories:
 - 转载
 tags:
-- Python
 - Linux
 - 软件
 ---

@@ -5,7 +5,6 @@ slug: yu-chao-pin-you-guan-de-wen-ti
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 软件
 - 搬家

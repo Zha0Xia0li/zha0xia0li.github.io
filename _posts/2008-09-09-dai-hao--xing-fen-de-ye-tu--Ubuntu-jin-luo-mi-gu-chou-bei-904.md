@@ -9,7 +9,6 @@ tags:
 - Linux
 - 软件
 - 开源
-- Apple
 ---
 [![](/assets/images/2008/09/e697a0e6a087e9a298.jpg)](/assets/images/2008/09/e697a0e6a087e9a298.jpg)Ubuntu老大Mark Shuttleworth今天宣布Ubuntu 9.04预计将于2009年3月发布，这个版本的代号为“活泼的怀俄明野兔-Jaunty Jackalope”。Ubuntu基本上每六个月就会发布一个包含最新版本的流行开源软件和服务。
 Mark Shuttleworth相信目前已经具备了和Windows以及Mac OS X竞争的条件，并且希望明年能够更多的计算机能安装运行Ubuntu Linux。

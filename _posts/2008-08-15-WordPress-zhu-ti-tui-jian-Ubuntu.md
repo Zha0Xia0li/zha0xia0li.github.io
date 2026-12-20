@@ -5,7 +5,6 @@ slug: WordPress-zhu-ti-tui-jian-Ubuntu
 categories:
 - 网络
 tags:
-- jekyll
 - Linux
 ---
 这个主题不错，对喜欢Ubuntu的朋友可是个不错的选择。

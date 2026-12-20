@@ -5,7 +5,6 @@ slug: jia-kuai-xi-tong-qi-dong-su-du
 categories:
 - 网络
 tags:
-- Python
 - Linux
 ---
 8、Optimize startup for faster boot Times（加快系统启动速度）

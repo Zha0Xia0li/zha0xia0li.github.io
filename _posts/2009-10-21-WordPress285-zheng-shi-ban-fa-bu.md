@@ -5,7 +5,7 @@ slug: WordPress285-zheng-shi-ban-fa-bu
 categories:
 - 资讯
 tags:
-- jekyll
+- 网站
 ---
 WordPress 2.8.5修复问题列表:
 # 修复Trackback拒绝服务攻击。

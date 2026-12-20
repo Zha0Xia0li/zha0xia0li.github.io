@@ -5,7 +5,6 @@ slug: ba-zhu-Google-zai-zhong-guo-de-zui-jia-chu-lu
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - 科技

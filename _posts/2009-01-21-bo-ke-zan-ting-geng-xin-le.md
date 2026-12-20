@@ -5,7 +5,6 @@ slug: bo-ke-zan-ting-geng-xin-le
 categories:
 - 杂项
 tags:
-- jekyll
 - 网站
 - 软件
 ---

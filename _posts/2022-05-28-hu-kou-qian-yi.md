@@ -5,7 +5,6 @@ slug: hu-kou-qian-yi
 categories:
 - 杂项
 tags:
-- jekyll
 - 家庭
 - 搬家
 ---

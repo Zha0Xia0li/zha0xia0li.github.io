@@ -5,7 +5,6 @@ slug: K2ReleaseCandidate6Released
 categories:
 - 科技
 tags:
-- jekyll
 - Google
 ---
 http://getk2.com/2008/04/k2-release-candidate-6-released/

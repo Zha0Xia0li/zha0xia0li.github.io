@@ -5,11 +5,9 @@ slug: wei-shi-mo-Firefox-zai-zhong-guo-zhan-you-shuai-di-
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 科技
 - 微博
-- Google
 ---
 [Keso](http://blog.donews.com/keso/archive/2009/03/24/1479323.aspx)大叔说：
 是因为firefox不支持支付宝，不支持网银，不支持招商银行，认为firefox应该加强与他们合作。

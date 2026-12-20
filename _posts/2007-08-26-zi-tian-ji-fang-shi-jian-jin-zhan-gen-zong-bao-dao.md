@@ -5,7 +5,6 @@ slug: zi-tian-ji-fang-shi-jian-jin-zhan-gen-zong-bao-dao
 categories:
 - 资讯
 tags:
-- Linux
 - 工作
 - 服务器
 ---

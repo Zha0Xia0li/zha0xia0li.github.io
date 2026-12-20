@@ -6,7 +6,6 @@ categories:
 - 科技
 tags:
 - 工作
-- Python
 - Linux
 - 软件
 - 科技

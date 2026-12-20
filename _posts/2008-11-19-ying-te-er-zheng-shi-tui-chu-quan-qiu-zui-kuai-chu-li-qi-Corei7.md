@@ -5,7 +5,6 @@ slug: ying-te-er-zheng-shi-tui-chu-quan-qiu-zui-kuai-chu-li-qi-Corei7
 categories:
 - 转载
 tags:
-- Linux
 - 工作
 - 服务器
 - 软件

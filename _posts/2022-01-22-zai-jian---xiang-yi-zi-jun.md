@@ -5,7 +5,7 @@ slug: zai-jian---xiang-yi-zi-jun
 categories:
 - 网络
 tags:
-- jekyll
+- Life
 ---
 ![](/assets/images/2022/01/下载-300x81.png)
 已经收了人家定金，虽然还没过户，但已经马上就不属于我了。再见，小香。

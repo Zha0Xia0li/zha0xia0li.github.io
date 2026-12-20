@@ -5,7 +5,6 @@ slug: jia-ru-RSSA-bo-ke-quan-ba
 categories:
 - 科技
 tags:
-- jekyll
 - Google
 - 网站
 - 域名

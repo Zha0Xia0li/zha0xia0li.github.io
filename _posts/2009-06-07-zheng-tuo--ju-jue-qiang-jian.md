@@ -5,8 +5,6 @@ slug: zheng-tuo--ju-jue-qiang-jian
 categories:
 - 网络
 tags:
-- jekyll
-- Google
 - 网站
 - 域名
 ---

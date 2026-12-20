@@ -5,7 +5,6 @@ slug: zi-dong-tong-bu-ri-zhi-nei-rong-dao-LiveSpace
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 登录到live Space，“选项－电子邮件设置”。

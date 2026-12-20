@@ -5,11 +5,9 @@ slug: wei-ruan-tui-chu-IE-cha-jian-zhu-ti-wang-zhan
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - 开源
-- Google
 ---
 [](http://www.cnbeta.com/images/topics/IE7.jpg)
 ![](/assets/images/2007/12/ie7.jpg)最新数据显示:开源浏览器[Firefox](http://www.firefoxcn.com/)目前的市场份额已经达到了8%，而四月份其市场占有率则为7.38%。IE目前的市场份额已经下降到了87.23%。 在浏览器领域,微软已经感到了很大的压力.

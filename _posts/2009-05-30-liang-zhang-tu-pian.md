@@ -5,7 +5,6 @@ slug: liang-zhang-tu-pian
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 ---
 ![](/assets/images/2009/05/imag0016.jpg)

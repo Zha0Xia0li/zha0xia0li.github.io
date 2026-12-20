@@ -5,7 +5,6 @@ slug: jiang-Nautilus-geng-gai-wei-qing-liang-ji-wen-jian-guan-li-qi-Thunar
 categories:
 - 网络
 tags:
-- Google
 - 软件
 ---
 92、Switch to a lightweight file manager（将Nautilus更改为轻量级文件管理器Thunar）

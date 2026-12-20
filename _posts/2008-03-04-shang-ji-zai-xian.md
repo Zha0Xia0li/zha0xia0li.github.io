@@ -5,7 +5,6 @@ slug: shang-ji-zai-xian
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - 音乐

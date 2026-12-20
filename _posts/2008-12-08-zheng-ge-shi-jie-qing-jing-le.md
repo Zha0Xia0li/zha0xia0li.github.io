@@ -6,7 +6,6 @@ categories:
 - 网络
 tags:
 - 微博
-- jekyll
 - 网站
 ---
 这几天，博客安装了twitter和delicious插件，自东把我的twitter和delicious上的内容post到我的blog上，通过几天的观察，blog简直乱的一塌糊涂。实在是受不了啦，还是改成侧边栏显示吧。这样，整个blog清净了好多。

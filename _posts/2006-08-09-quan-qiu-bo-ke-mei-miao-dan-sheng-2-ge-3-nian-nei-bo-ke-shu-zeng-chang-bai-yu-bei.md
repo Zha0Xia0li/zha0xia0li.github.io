@@ -5,7 +5,6 @@ slug: quan-qiu-bo-ke-mei-miao-dan-sheng-2-ge-3-nian-nei-bo-ke-shu-zeng-chang-bai
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 博客跟踪网站Technorati最近的统计数字显示,在过去的3年中,博客圈儿每半年就会扩大一倍.全球每天新诞生的博客为175000个.在2006年7 月31日,Technorati跟踪到了其第5000万个博客.

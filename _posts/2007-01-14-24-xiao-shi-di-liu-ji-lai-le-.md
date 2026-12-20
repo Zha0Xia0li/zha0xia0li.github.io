@@ -7,8 +7,6 @@ categories:
 tags:
 - Life
 - 阅读
-- Apple
-- JavaScript
 ---
 ![](/assets/images/2007/12/s2007114162856.jpg)
 24小时第六季抢先阅读

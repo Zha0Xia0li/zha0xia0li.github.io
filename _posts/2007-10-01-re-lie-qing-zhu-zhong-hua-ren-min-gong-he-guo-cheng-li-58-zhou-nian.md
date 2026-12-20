@@ -5,9 +5,7 @@ slug: re-lie-qing-zhu-zhong-hua-ren-min-gong-he-guo-cheng-li-58-zhou-nian
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
-- Linux
 - 软件
 - Life
 ---

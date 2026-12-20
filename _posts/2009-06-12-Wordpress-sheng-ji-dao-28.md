@@ -5,8 +5,6 @@ slug: Wordpress-sheng-ji-dao-28
 categories:
 - 网络
 tags:
-- jekyll
-- Google
 - 网站
 - 数据库
 ---

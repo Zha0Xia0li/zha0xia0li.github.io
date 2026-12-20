@@ -5,7 +5,7 @@ slug: kai-tong-RSS-ju-he-gong-neng
 categories:
 - 杂项
 tags:
-- jekyll
+- 网站
 ---
 ![](/assets/images/2007/12/n200667125811.jpg)
 本站开通RSS聚合功能，欢迎加入你的blog哦！

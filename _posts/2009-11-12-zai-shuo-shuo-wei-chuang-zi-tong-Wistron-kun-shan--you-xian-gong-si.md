@@ -5,7 +5,6 @@ slug: zai-shuo-shuo-wei-chuang-zi-tong-Wistron-kun-shan--you-xian-gong-si
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 软件
 - Life

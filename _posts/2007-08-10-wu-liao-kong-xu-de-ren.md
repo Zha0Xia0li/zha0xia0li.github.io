@@ -5,7 +5,6 @@ slug: wu-liao-kong-xu-de-ren
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - 域名
 ---

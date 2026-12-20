@@ -5,7 +5,8 @@ slug: WordPress-piao-liang-de-hou-tai-cha-jian
 categories:
 - 网络
 tags:
-- jekyll
+- 软件
+- 网站
 ---
 如果你不喜欢WordPress2.5的后台，推荐您一款超级漂亮的插件[Leopardadmin](http://www.teddyhwang.com/resources/leopardadmin/)，只要上传激活就可以了。
 

@@ -5,7 +5,6 @@ slug: ban-jia-cheng-gong-lou-
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Life
 - 域名

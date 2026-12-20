@@ -5,7 +5,6 @@ slug: 301-zhong-ding-xiang
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
 - Linux

@@ -5,7 +5,6 @@ slug: wei-TotemRhythmbox-tian-jia-fei-chang-ku-de-shi-jue-xiao-guo
 categories:
 - 网络
 tags:
-- Google
 - 软件
 ---
 3、Add cool new visualizations to Totem/Rhythmbox(为Totem/Rhythmbox添加非常酷的视觉效果)

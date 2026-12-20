@@ -5,7 +5,6 @@ slug: HelloWin7GoodbyeUbuntu
 categories:
 - 科技
 tags:
-- jekyll
 - Linux
 - 软件
 - 开源

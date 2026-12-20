@@ -5,7 +5,6 @@ slug: bo-ke-shi-shi-mo-
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
 ---
 今天，有人问我博客是什么。我想了一下，我说“这个很难解释明白”。

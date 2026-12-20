@@ -5,7 +5,6 @@ slug: tong-guo-GoogleMapsMashup-neng-wan-cheng-de-25-jian-shi
 categories:
 - 转载
 tags:
-- jekyll
 - 网站
 - Life
 - 旅行

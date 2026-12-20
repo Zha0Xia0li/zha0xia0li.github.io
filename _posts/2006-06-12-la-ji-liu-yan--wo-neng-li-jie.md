@@ -5,7 +5,6 @@ slug: la-ji-liu-yan--wo-neng-li-jie
 categories:
 - 科技
 tags:
-- jekyll
 - Google
 - 网站
 - 工作

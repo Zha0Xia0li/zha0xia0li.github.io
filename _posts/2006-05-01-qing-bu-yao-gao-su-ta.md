@@ -5,7 +5,6 @@ slug: qing-bu-yao-gao-su-ta
 categories:
 - 杂项
 tags:
-- jekyll
 - Google
 - 网站
 ---

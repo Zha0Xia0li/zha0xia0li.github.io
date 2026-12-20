@@ -5,8 +5,6 @@ slug: Vista-po-jie-fang-fa-shen-du-zong-jie
 categories:
 - 科技
 tags:
-- Python
-- Linux
 - 软件
 - 服务器
 - 科技

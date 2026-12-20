@@ -5,9 +5,7 @@ slug: shi-bu-wei-lian-shou-zhong-quan-zheng-dun-IDC-yun-ying-shang
 categories:
 - 资讯
 tags:
-- jekyll
 - 网站
-- Linux
 - 域名
 - 服务器
 ---

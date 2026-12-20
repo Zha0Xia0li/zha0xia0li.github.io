@@ -6,7 +6,6 @@ categories:
 - 网络
 tags:
 - 开源
-- Google
 - Linux
 - 软件
 ---

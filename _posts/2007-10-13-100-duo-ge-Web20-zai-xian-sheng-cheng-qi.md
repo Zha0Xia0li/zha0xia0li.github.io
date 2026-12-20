@@ -5,7 +5,6 @@ slug: 100-duo-ge-Web20-zai-xian-sheng-cheng-qi
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - JavaScript
 - 软件

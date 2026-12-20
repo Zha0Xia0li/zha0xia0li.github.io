@@ -5,10 +5,8 @@ slug: ren-ren-du-lai-FaceBookSNS-shi-yong-jian-zhan-cheng-xu-tui-jian
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
-- Python
 - 数据库
 ---
 本文作者：阳志平

@@ -5,9 +5,6 @@ slug: zhong-wen-WordPress-gong-ju-xiang
 categories:
 - 网络
 tags:
-- jekyll
-- Google
-- Python
 - 软件
 ---
 老帖了，新转下！

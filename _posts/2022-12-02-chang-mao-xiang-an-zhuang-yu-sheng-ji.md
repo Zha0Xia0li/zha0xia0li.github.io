@@ -6,7 +6,6 @@ categories:
 - 网络
 tags:
 - gotosocial
-- JavaScript
 ---
 遇到了几个小错误，记录一下。
 1. Ruby version has been bumped to 3.0.4

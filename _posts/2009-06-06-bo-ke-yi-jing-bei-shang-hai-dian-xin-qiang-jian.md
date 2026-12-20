@@ -5,7 +5,6 @@ slug: bo-ke-yi-jing-bei-shang-hai-dian-xin-qiang-jian
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - Life
 - 域名

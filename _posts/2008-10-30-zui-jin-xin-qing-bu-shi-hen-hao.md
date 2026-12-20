@@ -5,7 +5,6 @@ slug: zui-jin-xin-qing-bu-shi-hen-hao
 categories:
 - 资讯
 tags:
-- jekyll
 - 工作
 - Linux
 ---

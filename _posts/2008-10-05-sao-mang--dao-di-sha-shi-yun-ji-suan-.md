@@ -5,10 +5,8 @@ slug: sao-mang--dao-di-sha-shi-yun-ji-suan-
 categories:
 - 转载
 tags:
-- jekyll
 - 工作
 - 数据库
-- Linux
 - 软件
 ---
 我回来了，真累阿，睡了一下午。

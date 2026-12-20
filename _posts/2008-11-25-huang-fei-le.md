@@ -5,7 +5,6 @@ slug: huang-fei-le
 categories:
 - 科技
 tags:
-- jekyll
 - 工作
 - 网站
 - Linux

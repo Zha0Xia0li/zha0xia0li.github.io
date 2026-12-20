@@ -5,7 +5,6 @@ slug: wo-zhe--hun-hun--de-ji-tian
 categories:
 - 网络
 tags:
-- jekyll
 - 工作
 - 数据库
 ---

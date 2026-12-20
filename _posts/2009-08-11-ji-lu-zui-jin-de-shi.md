@@ -5,7 +5,6 @@ slug: ji-lu-zui-jin-de-shi
 categories:
 - 生活
 tags:
-- jekyll
 - 网站
 - 家庭
 ---

@@ -5,7 +5,7 @@ slug: mei-guo-jiang-blog-ding-xing-wei-mei-ti-blogger-quan-yi-de-dao-bao-zhang
 categories:
 - 资讯
 tags:
-- jekyll
+- 网站
 ---
 美国FEC（联邦电子委员会）在昨天决定将政治类blog定位为媒体。并且符合各种适用于媒体的法律。
 事件的起因是著名的左翼blog The Daily Kos。因为它在自己的页面上销售广告，并且为候选人提供媒体宣传服务。因此有很多人认为其应该归属于竞选财政法管制下。

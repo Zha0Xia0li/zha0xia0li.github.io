@@ -5,9 +5,7 @@ slug: wei-he-zhong-guo-de-wang-min-he-zhan-chang-hui-zao-bi-shi-
 categories:
 - 转载
 tags:
-- Linux
 - 服务器
-- 疫情
 ---
 使用国外虚拟主机的[中国站长](http://www.xbaohe.com/2007/09/26/china/)会发现，主机服务商在处理被GFW屏蔽IP的问题上非常积极，通常会主动帮用户更换IP。虽然被中国大陆屏蔽IP不是一件好事情，并且会影响对中国站长的销售，但是为什么这些公司会乐意这样做? 除了服务品质高外还有其他原因吗?
 

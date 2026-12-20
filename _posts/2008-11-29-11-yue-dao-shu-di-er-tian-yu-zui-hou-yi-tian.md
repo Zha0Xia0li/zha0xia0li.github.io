@@ -5,7 +5,6 @@ slug: 11-yue-dao-shu-di-er-tian-yu-zui-hou-yi-tian
 categories:
 - 网络
 tags:
-- jekyll
 - 网站
 - Linux
 - Life

@@ -5,7 +5,6 @@ slug: kuai-su-qi-dong-ying-yong-cheng-xu
 categories:
 - 网络
 tags:
-- Google
 - 软件
 ---
 33、Quickly run applications without opening a terminal window（快速启动应用程序）

@@ -5,7 +5,6 @@ slug: ye-fa-FriendFeed-yao-qing
 categories:
 - 科技
 tags:
-- jekyll
 - 网站
 - 软件
 - 微博
