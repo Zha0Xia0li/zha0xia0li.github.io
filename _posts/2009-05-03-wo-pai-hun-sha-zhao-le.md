@@ -8,6 +8,7 @@ tags:
 - Life
 ---
 (^__^) 嘻嘻……，差不多男人最帅女人最美的时候了。
+
 ![](/assets/images/2009/05/DSCF3781-scaled.jpg)
 
 ![](/assets/images/2009/05/DSCF3783-scaled.jpg)

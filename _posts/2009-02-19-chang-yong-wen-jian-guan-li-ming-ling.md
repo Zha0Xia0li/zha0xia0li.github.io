@@ -13,6 +13,7 @@ ls 列出当前文件夹下的文件和文件夹
 -h : 文件大小现实为(KB, MB, GB)的形势
 例如: ls -l
 cd 进入文件夹; cd .. （后面两个英文点，回到母文件夹）
+
 例如: cd /home/keir
 cp 拷贝文件或文件夹
 例如: cp /home/keir/file.doc /home/keir/Desktop/
@@ -24,4 +25,5 @@ rm 删除文件或文件夹
 mkdir 新建文件夹
 例如: mkdir newfolder
 less 显示文本文档内容 键盘上/下方向键滚动屏幕，Esc键退出。
+
 例如: less file.txt

@@ -16,8 +16,11 @@ tags:
 
 ![](/assets/images/2026/06/06-1.png)
 2)DNS服务器同样指向主路由. 
+
 ![](/assets/images/2026/06/06-2.png)
 3）DHCP 这里忽略此接口. 
+
 ![](/assets/images/2026/06/06-3.png)
 4）安全这里，如下勾选，并删除原本的WAN口转发. 
+
 ![](/assets/images/2026/06/06-4.png)

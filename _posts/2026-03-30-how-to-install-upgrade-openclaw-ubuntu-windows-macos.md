@@ -250,7 +250,9 @@ openclaw gateway stop
 ### Q1：安装时报错 "Permission denied"
 
 解决方案：
+
 - Linux/macOS：使用 `sudo` 或修复 npm 权限
+
 ```bash
 sudo npm install -g openclaw
 ```
@@ -258,6 +260,7 @@ sudo npm install -g openclaw
 ### Q2：node: command not found
 
 解决方案：
+
 - 确认 Node.js 已正确安装
 - 重启终端或重新登录系统
 - 检查 PATH 环境变量
@@ -265,7 +268,9 @@ sudo npm install -g openclaw
 ### Q3：npm 安装慢或失败
 
 解决方案：
+
 - 使用淘宝镜像
+
 ```bash
 npm install -g openclaw --registry=https://registry.npmmirror.com
 ```

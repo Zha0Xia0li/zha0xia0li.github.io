@@ -20,7 +20,9 @@ Alt+Tab 窗口切换
 Ctrl+Alt+left/right 虚拟桌面切换
 Windows+E 虚拟桌面展示
 Windows+M 高亮窗口显示，夜间模式（不知道该怎么表述）
+
 Windows+N 高亮窗口显示，夜间模式（不知道该怎么表述）
+
 Ctrl+Alt+Backspace 重启X窗口
 Alt+F9 最小化
 Alt+F10 最大化

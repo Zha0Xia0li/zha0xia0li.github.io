@@ -10,7 +10,9 @@ tags:
 - 服务器
 ---
 Ubuntu创始人Mark Shuttleworth正式宣布，Ubuntu 9.10将于今年10月份发布，开发代号为“Karmic Koala”。
+
 全新的令人印象更加深刻的启动图形。
+
 Ubuntu9.04将包含下列新特性：
 
 更快的启动速度

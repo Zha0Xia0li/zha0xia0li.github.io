@@ -9,12 +9,16 @@ tags:
 - docker
 ---
 1. 进入搭建文件夹
+
 cd gotosocial
+
 2. 停止服务
+
 docker-compose down
 3.修改要升级的版本
 nano docker-compose.yaml
 4.拉取对应版本（0.7.0为例）
+
 docker pull superseriousbusiness/gotosocial:0.7.0
 5.启动服务
 docker-compose up -d

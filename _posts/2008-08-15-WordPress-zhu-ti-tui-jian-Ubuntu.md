@@ -8,6 +8,7 @@ tags:
 - Linux
 ---
 这个主题不错，对喜欢Ubuntu的朋友可是个不错的选择。
+
 [![](/assets/images/2008/08/ubuntu-wp-300x225.jpg)](/assets/images/2008/08/ubuntu-wp-300x225.jpg)
 作者：[Ubuntu WP](http://lirent.net/themes/released-ubuntu-wp-free-wordpress-theme.html)
 语言：英文

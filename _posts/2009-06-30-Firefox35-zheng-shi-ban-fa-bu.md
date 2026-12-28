@@ -10,6 +10,7 @@ tags:
 - Linux
 ---
 Mozilla 已开始为广大 Firefox 用户提供 3.5 正式版本的下载。Firefox 3.5 基于 Mozilla 的 Gecko 1.9.1 渲染引擎，主要添加了以下新功能：
+
  隐身浏览模式
  新的 TraceMonkey JavaScript 引擎
  能够使用针对 geolocation 的 Web 标准来提供位置感知的浏览体验

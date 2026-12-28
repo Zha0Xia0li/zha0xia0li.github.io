@@ -11,7 +11,9 @@ tags:
 - 搬家
 ---
 [](http://www.pcpchina.com/news/pics/logos/ms_vista.gif)![](/assets/images/2007/12/ms_vista.gif)Windows Vista RC1的进步是巨大的，而且也拥有几百种新特性。实际上，Paul有5个最喜爱的功能，它们不需要是最好的5个，但它们绝对是5个伟大的功能。
+
 5. Windows ReadyBoost
+
 首次听说这个功能像是科幻小说一般：Windows Vista 的 ReadyBoost 功能可以使用USB 2.0闪存加速Vista PC的性能。在一阵傻笑之后，我意识到这项功能不是玩笑，它是认真的。
 
 当然，有个先决条件，这就是USB存储器必须满足一定的性能和容量要求：2.5MB/s传输、4K的随机读取速度，1.75MB/s的传输、512K的随机写入速度；64MB到8GB的空闲空间；总容量256MB以上。

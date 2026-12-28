@@ -12,6 +12,7 @@ tags:
 ---
 来自：[酋 长](http://www.wopus.org/author/qiuzhang) August 2nd 2008  [http://www.wopus.org/features-plan-wordpress-27.html](http://www.wopus.org/features-plan-wordpress-27.html)
 WordPrss 2.6才发布不久，大家又都开始憧憬2.7版了，通过[一些关于WordPress 2.6版的有趣数字](http://www.wopus.org/26-by-the-numbers.html)这篇文章，对WordPress大家应该有一些了解，而[图文解说WordPress 2.6新功能](http://www.wopus.org/new-features-wordpress26.html)，相信大家对WordPress 2.7版会有更多的期待。
+
 还是那句话，WordPress如果继续这么发展下午，真的感觉有点恐怖，毕竟很多功能，已经不单单的只能用Blog平台来形容了。特别是2.7版本里的一些功能，开始吧！
 
 1，Comments API
@@ -52,5 +53,7 @@ WordPess一个强项就是SEO，但很多朋友还是会手动的增强一下，
 如果你想了解关于WordPress 2.7版本的更多细节，可以看看这里：[WordPress codex](http://codex.wordpress.org/Version_2.7)。
 
 如果各位也有关于Wordpress 2.7版本的消息，，欢迎留言分享！！
+
 8.2上午更新：感谢[wangyh](http://wangyh.net/)，每太注意原文地址。
+
 文章翻译自：[http://www.wopus.org/features-plan-wordpress-27.html#comment-1099](http://www.wopus.org/features-plan-wordpress-27.html#comment-1099)

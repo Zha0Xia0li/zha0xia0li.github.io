@@ -12,9 +12,15 @@ tags:
 Local View： [Test Run](http://wpthemes.blogohblog.net/index.php?wptheme=Limau+Orange) |原版下载：[Download](http://www.blogohblog.com/download/limauorange.zip)
 
 本站修改版本下载：
+
 主要修改了：
+
 1、修改了CSS，使其更适合中文，英文的地方修改为中文。
+
 2、增加了一些插件支持，相关日志，分页功能，日志浏览次数等。
+
 3、删掉了原来的广告，修改为阿里妈妈们广告，广告代码更容易修改。
+
 4、一些细节地方修改。。。
+
 （压缩包内包含logo PSD 源文件）

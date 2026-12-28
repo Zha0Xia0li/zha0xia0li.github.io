@@ -28,26 +28,34 @@ RAILS_ENV=production bin/tootctl preview_cards remove
 RAILS_ENV=production bin/tootctl media remove-orphans
 
 定期备份：
+
 准备工作： apt install lrzsz
 
 1. PostgreSQL 数据库
+
 su - mastodon
 pg_dump mastodon_production > dump.sql
 sz dump.sql
 rm dump.sql
+
 2. .env.production 文件或等效文件中的应用密钥
+
 cd /home/mastodon/live
 ls -a
 sz .env.production
 (应用密钥是最容易备份的，因为它们是不变的。你只需要将 .env.production 存储在安全的地方就可以了。)
+
 3. 用户上传的文件
+
 su - mastodon
 cd live/public
 tar -zcvf system.tar.gz system
 sz system.tar.gz
 rm system.tar.gz
 如果你使用本地文件存储，复制体积巨大的 public/system 目录（默认存储上传文件的地方）
+
 4. Redis 数据库
+
 root
 cd /var/lib/redis
 sz dump.rdb

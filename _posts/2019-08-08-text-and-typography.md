@@ -12,15 +12,19 @@ tags:
 ## Headings
 
 # H1 — heading
+
 {: .mt-4 .mb-0 }
 
 ## H2 — heading
+
 {: data-toc-skip='' .mt-4 .mb-0 }
 
 ### H3 — heading
+
 {: data-toc-skip='' .mt-4 .mb-0 }
 
 #### H4 — heading
+
 {: data-toc-skip='' .mt-4 }
 
 ## Paragraph
@@ -63,15 +67,19 @@ Moon
 ## Prompts
 
 > An example showing the `tip` type prompt.
+
 {: .prompt-tip }
 
 > An example showing the `info` type prompt.
+
 {: .prompt-info }
 
 > An example showing the `warning` type prompt.
+
 {: .prompt-warning }
 
 > An example showing the `danger` type prompt.
+
 {: .prompt-danger }
 
 ## Tables
@@ -120,6 +128,7 @@ fi;
   "colors/light-typography",
   "colors/dark-typography";
 ```
+
 {: file='_sass/jekyll-theme-chirpy.scss'}
 
 ## Mathematics

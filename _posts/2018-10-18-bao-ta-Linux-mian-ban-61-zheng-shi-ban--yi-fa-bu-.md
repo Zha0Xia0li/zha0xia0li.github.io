@@ -15,6 +15,7 @@ tags:
 墙裂推荐，非常非常好用的面板。VPS 建站让你从此不再恐惧代码。
 
 更新日志：
+
 1、修正在未绑定宝塔官网帐号的情况下宝塔SSL和绑定微信时未提示绑定宝塔官网帐号的问题
 2、修正对Apache2.2的兼容
 3、修正Python3环境下的兼容性
@@ -28,7 +29,9 @@ tags:
 安装脚本：
 
 Centos/Redhat/Fedora:
+
 wget -O install.sh http://download.bt.cn/install/install_6.0.sh && bash install.sh
 
 Debian/Ubuntu:
+
 wget -O install.sh http://download.bt.cn/install/install-ubuntu_6.0.sh && bash install.sh

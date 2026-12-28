@@ -8,6 +8,7 @@ tags:
 - 软件
 ---
 老帖了，新转下！
+
 用来解决官方 WordPress 没有照顾到的中文相关问题。使用这个插件，你可以显示随机文章，最新留言，留言最多文章，发表评论最多的网友，以及真正的文章摘要（如果你的模板里使用的是the_excerpt()来调用内容的话）等等，真正截断，没有乱码。
 
 这个插件由 [WordPress 随机文章](http://yanfeng.org/blog/373/)和 [WordPress 评论插件](http://yanfeng.org/blog/479/)合并增强而来。在激活这个插件之前，请务必先停用这两个插件，不然的话会有冲突。
@@ -18,7 +19,9 @@ tags:
 
 解压缩，把 mulberrykit.php 上传至 /wp-content/plugins/
 在管理界面里激活 中文 WordPress 工具箱插件（如果你在使用 [WordPress 随机文章](http://yanfeng.org/blog/373/)和 [WordPress 评论插件](http://yanfeng.org/blog/479/)，务必先停用这两个插件。）
+
 使用说明：
+
 1、最新回响
 
 调用方式：get_recent_comments($no_comments = 5, $before = ‘-  ‘, $after = ‘
@@ -31,6 +34,7 @@ $after：每条记录后显示的文字，缺省
 $show_pass_post：是(true)/否(false)显示保护了的文章，缺省否(false)
 
 补充：
+
 kdolphin 在回应里提出，希望在最新回响里不显示自己的回应。这很容易做到。在get_recentcomments() 这个函数里找到这一句
 
 post_status = ‘publish’
@@ -44,6 +48,7 @@ AND comment_author != ‘桑葚’
 注意：最好在wp的插件编辑窗口下改，以免乱码的问题。
 
 根据网友的建议加上了两个相关的函数：
+
 仅显示留言，不包括引用
 仅显示引用（包括trackback和pingback）
 
@@ -76,7 +81,9 @@ $skip_posts：跳过多少篇文章，缺省为0；
 5、随机文章
 
 由[这个插件](http://www.w-a-s-a-b-i.com/archives/2004/05/27/wordpress-random-posts-plugin/)修改而来：
+
 > a、改了提取excerpt摘要的方式，可适用于中文；
+
 b、摘要可显示于文章链接的title里，或者直接在页面上，可选；
 c、在文章链接的title里显示日期。
 

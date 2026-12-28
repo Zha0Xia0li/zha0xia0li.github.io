@@ -14,6 +14,7 @@ tags:
 
 1.[Launchy](http://www.launchy.net/)[ ](http://www.launchy.net/)
 Launchy 是最好的免费软件之一，它能通过设置的快捷键快速的打开你的文件、文件夹、书签等，它还集合了一些功能，能通过快捷键进行：# 在 Google 上进行搜索
+
 # 查询天气情况
 # 搜索其他网站
 # 浏览您的电脑

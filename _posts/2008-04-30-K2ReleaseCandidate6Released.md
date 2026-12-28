@@ -17,6 +17,7 @@ New features:
 	- Support for [Theme Style Sheet](http://codex.wordpress.org/Theme_Development#Theme_Style_Sheet).
 
 	[Hooks](http://codex.wordpress.org/Plugin_API) and PHP support for Styles: [mod K2 without needing to change the code](http://code.google.com/p/kaytwo/wiki/K2CSSandCustomCSS).
+
 	- WP 2.5: Avatar support.
 
 	- WP 2.5: You can now manage uploaded header images through the Media Library.

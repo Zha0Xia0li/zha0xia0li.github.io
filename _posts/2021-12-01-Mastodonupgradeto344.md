@@ -9,10 +9,12 @@ tags:
 - gotosocial
 ---
 记录下升级方式：
+
 su - mastodon
 cd /home/mastodon/live
 
 git config --global user.name "X1a0l1"
+
 git config --global user.email "zhaoxiaoli@foxmail.com"
 
 git stash

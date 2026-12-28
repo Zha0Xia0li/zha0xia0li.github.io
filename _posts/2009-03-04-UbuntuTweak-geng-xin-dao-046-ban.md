@@ -11,10 +11,13 @@ tags:
 ---
 ![](/assets/images/2009/03/e697a0e6a087e9a2981.jpg)
 Ubuntu Tweak 0.4.6主要有以下更新：
+
 完全支持Ubuntu 9.04；
 加入了许多新的第三方源：Gnome global menu, gwibber, Chromium brower, U
 buntu Tweak testing, AWN testing, Specto.
+
 修正了大量Bug：
+
  Fixed #298300, cannot run 0.4.2 without compiz installed
  Fixed #331050, Error with 3rd party repositories
  Fixed #332110, it crashed before beginning
@@ -28,6 +31,7 @@ buntu Tweak testing, AWN testing, Specto.
  Fixed the bug which can’t clean the config files.
 
 下载：
+
 Source Code
 [ubuntu-tweak_0.4.6.orig.tar.gz](http://ubuntu-tweak.googlecode.com/files/ubuntu-tweak_0.4.6.orig.tar.gz)
 Deb package for all

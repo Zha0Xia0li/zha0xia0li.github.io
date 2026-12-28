@@ -11,14 +11,20 @@ tags:
 - 搬家
 ---
 比较详细的步骤，转过来留作备用。
+
 WordPress搬家
 WordPress是基于PHP+MySQL数据库的，所以搬家不像使用Access的mdb数据库那样直接拷贝那么简单，再加上更换域名的话，步骤稍微麻烦一点，假如要想更换AAA.com搬家并使用BBB.com域名的话，步骤有以下几步：
+
 1. 在BBB.com建立一个全新的WordPress，并且配置好MySQL的数据库。
 2. 拷贝或者移动AAA.com下面的所有文教到BBB.com，并检测文件的正确性。
+
 3.将AAA.com的MySQL数据库导出，然后使用Notepad++之类的文本编辑器打开并替换所有的AAA.com为BBB.com，
 保存以后导入到BBB.com的数据库。转到BBB.com的文件架确保wp-cofig.php指向正确的数据库。
+
 4.转到BBB.com的后台，将WordPress的地址更换为BBB.com。
+
 5. 重定向AAA.com到BBB.com，打开AAA.com的网站文件夹根目录，找到或者新建.htaccess，文件内容：
+
 RewriteEngine on
 RewriteCond %{HTTP_HOST} bbb.com
 RewriteRule ^(.) http://www.bbb.com/$1 [R]

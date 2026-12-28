@@ -72,6 +72,7 @@ $ bundle exec jekyll serve
 ```
 
 > If you are using Dev Containers, you must run that command in the VS Code Terminal.
+
 {: .prompt-info }
 
 After a few seconds, the local server will be available at .
@@ -119,6 +120,7 @@ Prepare the following:
 Next, configure the _Pages_ service:
 
 1. Go to your repository on GitHub. Select the _Settings_ tab, then click _Pages_ in the left navigation bar. In the Source section (under _Build and deployment_), select [GitHub Actions][pages-workflow-src] from the dropdown menu.
+
    ![Build source](pages-source-light.png){: .light .border .normal w='375' h='140' }
    ![Build source](pages-source-dark.png){: .dark .normal w='375' h='140' }
 

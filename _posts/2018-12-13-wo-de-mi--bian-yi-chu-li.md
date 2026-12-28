@@ -12,6 +12,7 @@ tags:
 ![](/assets/images/2018/12/afaf-450x175-2-450x175.gif)
 
 > 7x24.shop （已建站，淘宝天猫优惠券）
+
   mingjing.live (有终端，明镜火拍，原网址：mingjinglive.com)
   pay.cat (已建站，支付猫，这个小贵)
   tere.st (hack 米， interest)

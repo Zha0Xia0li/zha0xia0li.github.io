@@ -8,9 +8,11 @@ tags:
 - Google
 ---
 盼望了好久，今天终于收到邀请了。[Google Analytics](https://www.google.com/analytics/home/?et=reset&hl=zh-CN)在刚出来的时候我就主意到了，可是却晚了一步，只好一次又一次的去主页上申请。在已经到了绝望的时候突然收到邀请了，好高兴哦。
+
 ![](/assets/images/2007/12/intro_small.jpg)
 [](https://www.google.com/analytics/home/images/intro_small.jpg)
 原文如下：
+
 Hello,
 We are ready for you to create your Google Analytics account! Please follow the instructions below to redeem your invitation code.
 

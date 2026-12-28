@@ -8,6 +8,7 @@ tags:
 - gotosocial
 ---
 记录下升级过程，中间踩了几个小坑，折腾了一个多小时。
+
 su - mastodon
 bundle config deployment false
 cd /home/mastodon/live

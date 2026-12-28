@@ -8,6 +8,7 @@ tags:
 - 装修
 ---
 2022.08.26， 8：08，开工大吉。 第一步，旧的装修拆除。 为其至少三个月的装修正式开始。
+
 ![](/assets/images/2022/08/3aae2eb72b802062fbbde9214bbe548-scaled-e1661524654365.jpg)
 
 ![](/assets/images/2022/08/f3219367d61bb3599f9fb88c76ffa41-scaled.jpg)

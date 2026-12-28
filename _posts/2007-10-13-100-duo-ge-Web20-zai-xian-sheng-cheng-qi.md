@@ -37,6 +37,7 @@ tags:
 	- [PHP/SWF Charts](http://www.maani.us/charts/index.php?menu=Introduction) is a simple, yet powerful PHP tool to create attractive web charts and graphs from dynamic data
 
 	[ACME Label Maker](http://www.acme.com/labelmaker/) Make a label
+
 	- [Create A Graph](http://nces.ed.gov/nceskids/Graphing/) Create Graphs and Charts
 
 	- [iGal](http://www.stanford.edu/%7Eepop/igal/) Online Image GALlery generator
@@ -314,6 +315,7 @@ ASCII生成器
 PDF生成器
 
 	html2pdf Type the URL of a Webpage of your Choice to generate a PDF file
+
 	- [Notepad Generator - 1.0.0a](http://www.botsko.net/Demos/notepad_generator/) This tool allows you to customize a PDF notepad
 
 	- [PDFCreator](http://www.pdfforge.org/products/pdfcreator) PDFCreator is a free tool to create PDF files from nearly any Windows application

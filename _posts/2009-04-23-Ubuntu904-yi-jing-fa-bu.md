@@ -9,6 +9,7 @@ tags:
 - 服务器
 ---
 按照 Ubuntu 9.04 (Jaunty Jackalope) 官方发布的系统开发日程， Ubuntu 9.04 正式版将在今天对外发布。（虽然官方还没有更新，不过按照以往的下载地址，已经可以下载到正式版的镜像文件了。）Ubuntu的第十个版本，带来了更多惊喜，更新内容包括：
+
 1、桌面环境GNOME 2.26；
 2、UPnP可支持Totem；
 3、MAPI支持Evolution邮件客户端；
@@ -18,6 +19,7 @@ tags:
 7、更强大的启动性能（提速30%）；
 8、Linux 2.6.28内核；
 9、支持Ext4文件系统（Ext3仍为默认设置）
+
 下载:Ubuntu 9.04
 [http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-i386.iso](http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-i386.iso)
 [http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-amd64.iso](http://releases.ubuntu.com/releases/.pool/ubuntu-9.04-desktop-amd64.iso)

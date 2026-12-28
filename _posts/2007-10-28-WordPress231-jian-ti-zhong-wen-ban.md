@@ -21,6 +21,7 @@ tags:
 
 由于2.3还存在一些安全的问题，所以建议强烈建议更新 WordPress 2.3.1
 WordPress 中文团队从昨天下午到现在一直在更新中文版并修正以前中文包中存在的问题，现在终于发布！
+
 下载地址：[http://code.google.com/p/wpcn/downloads/list](http://code.google.com/p/wpcn/downloads/list)
 升级：如果您正在使用 2.3 版本，那么只需要将 2.3.1 版本所有文件上传到服务器上覆盖掉原文件即刻，无需其他操作，如果您使用较早版本（2.3版本之前）的 WordPress，请按以下步骤进行升级：
 

@@ -11,6 +11,7 @@ tags:
 今天，WordPress 开发团队发布了 WordPress 2.6 beta3 版本，这也是公开发布的 WordPress 2.6 的第三个测试版。在此之前，WordPress 将 2.6 正式版的发布日期向后延迟了一周，正式版本将于 7 月14日左右发布。根据 WordPress 2.6 beta3 版本，我们 WordPress中文站 制作了相应的中文版本，供对新版感兴趣的中文用户抢鲜试用。
 
 WordPress 2.6 beta3 版本相对于之前的 beta2 版本主要做了如下更新：
+
 # Image captions（图像标题？我还没看明白 Caption 与 Title 的区别 ）
 # Yet more inline documentation（更多内置文档）
 # “Add Media” buttons for the RTE full-screen mode （“添加媒体”按钮实时支持全屏模式）

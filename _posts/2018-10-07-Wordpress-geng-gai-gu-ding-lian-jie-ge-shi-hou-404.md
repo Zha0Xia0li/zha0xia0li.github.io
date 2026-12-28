@@ -8,4 +8,5 @@ tags:
 - 网站
 ---
 进入宝塔面板， 网站-设置-伪连接，找到wordpress， 保存。 OK。
+
 [![](/assets/images/2018/10/44-300x289.png)](/uploads/2018/10/44.png)

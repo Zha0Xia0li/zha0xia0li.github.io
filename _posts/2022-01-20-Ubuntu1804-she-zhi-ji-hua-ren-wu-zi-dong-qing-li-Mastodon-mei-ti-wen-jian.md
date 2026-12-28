@@ -10,12 +10,16 @@ tags:
 - gotosocial
 ---
 原文链接在这里，怕找不到，抄过来备用。
+
 https://blog.error.im/index.php/archives/3/
 由于Mastodon外站缓存文件会非常占用硬盘，并且很多站点都是在便宜的小硬盘vps上搭建所以非常有必要经常清理站外媒体文件。
+
 我们可以通过设置Ubuntu计划任务来实现自动清理站外缓存。
+
 我在Ubuntu18.04系统下按Mastodon官方文档教程搭建的实例。所以如果是用别的方式搭建的请忽略此文章。
 
 su - mastodon //切换到Mastodon用户。
+
 crontab -e //打开编辑器
 写入以下代码
 SHELL=/bin/bash
