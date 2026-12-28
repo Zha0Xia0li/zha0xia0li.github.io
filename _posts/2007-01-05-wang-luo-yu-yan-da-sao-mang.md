@@ -1130,6 +1130,7 @@ tags:
 　　　　cft Comfort,安慰，舒适。（英文）
 
 　　　　CGP Computer Gaming Pseudodementia的缩写，电脑游戏性痴呆症．
+
 　　　　CG Computer Graphics,计算机所做图形。
 
 　　　　cool毙 酷毙。 有时也用：“裤”“库”都来自于“Cool“!

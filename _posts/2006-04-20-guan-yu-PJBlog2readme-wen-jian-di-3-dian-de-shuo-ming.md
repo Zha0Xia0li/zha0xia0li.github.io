@@ -46,4 +46,5 @@ Const AccessFile="blogDB/PBLog2.asp"
 把数据库路径blogDB/PBLog2.asp改掉，比如改成zxcf/PBLog2.asp ．改好后把你根目录下面的数据库文件夹改成相应的名字．
 
 就OK了．
+
 [Hhdcr]
